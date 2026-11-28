@@ -1,0 +1,9 @@
+# Keep game images, saves and build artifacts out of git. Publish the BPS as a release asset.
+*.gba
+*.sav
+*.ss*
+*.bps
+*.ips
+Shining Soul II (USA)/
+build/
+__pycache__/

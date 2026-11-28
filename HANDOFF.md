@@ -1,0 +1,39 @@
+# Maintainer handoff
+
+## Reproduce the playtest
+
+Start with the build commands in the [README](README.md). The 2026-11-27 release enables 35 patches. Compare the ROM and BPS hashes with the [release fingerprints](CHANGELOG.md#release-fingerprints). The base is read-only. Generated files and personal saves stay in ignored directories.
+
+A fast end-to-end check is to apply the release BPS to a clean USA dump in an independent BPS patcher, then compare the resulting ROM hash with a source build. Boot it in mGBA, enter Goblin Fort and open Status. The EXP bar should be visible during play, and NEXT should decrease after a kill that awards EXP within the same level.
+
+## Where to make a change
+
+| Area | Source |
+| --- | --- |
+| Build order, base-ROM hash, BPS output | [Build script](tools/build.py) |
+| Default feature flags, loot and class tuning | [Patch registry](hack/patches.py) |
+| Boss trophies, smith recipes, preview and EXP gear | [Recipe data](hack/boss_recipes.py) and [implementation](hack/equipment_rewards.py) |
+| Casting a book from a rod | [Spellbinding](hack/spellbinding.py) |
+| Set bonuses, unique weapons and utility affixes | [Sets](hack/sets.py), [weapons](hack/newweapons.py), [affixes](hack/affixes.py) |
+| Field and Status displays | [EXP display](hack/experience_display.py) and [boss HP](hack/bossbar.py) |
+| Inventory and persistent storage | [Stacks](hack/stackables.py) and [warehouse](hack/warehouse.py) |
+
+Use the USA [ROM map](docs/rom-map.md) for addresses. For a new feature, register the module in the builder, document its patch function for `--list`, and check expected bytes before replacing original instructions. Test the feature alone and in the full build so overlapping patches are caught. Capstone is used by the optional disassembler, and Pillow by the Windows screenshot tool. The town save, ROM dumps and symbol caches mentioned in historical reports are local fixtures.
+
+## Open work
+
+- [Gameplay review](docs/gameplay-roadmap.md) ranks the next features and gives a first test for each. The Brawler knife remains the early combat benchmark.
+- [Verification summary](docs/checks/README.md) covers trophy delivery, all recipes, rod casting, extended sets and EXP. Prioritize natural play beyond dungeon two, a Pizza Boy battery-save round trip, Evade and Counter against real attacks, stacked quest items and the four Force secrets.
+- Document a new release by updating the player guide and notes, rebuilding from a clean USA base, checking the BPS with an independent patcher and attaching only the BPS to the matching release tag.
+
+## Address notes
+
+The USA function names were cross-referenced against the [European decompilation](https://github.com/MatyMeatBoy/SS2Decomp). The [community modding environment](https://github.com/Ddhuet/SS2-Modding-Environment) informed research into class behavior and crafting. Confirm addresses against the USA base before editing.
+
+Useful addresses found in round two (USA file offsets): spell table `0x540D4C` (24 bytes per spell
+kind: power, element, flag, 7 SP costs; kinds follow spell-book order, 7 Summon, 13 Demon Breath,
+17 Dagger Dance); spell damage function `0x68D84` (divisor 27000 literal at `0x68E60`); SP regen
+numerator literal `0xD9F0`; Summon task `0x70EC8`, Dagger Dance task `0x6FCFC`; starting gear, 8
+records of 12 bytes per class from `0x4DC428` in the order Warrior, Sorceress, Priestess, Brawler,
+Ninja, Archer, Dragonute, Dark Wizard, secret; generic loot tier table `0x53BC08`; forge function
+`0x83C08`; skill ranks at character record `+0x40 + 4 x index`; equipped weapons from record `+0x7C`.
