@@ -4,6 +4,7 @@ Check the release fingerprints against the [patch notes](../../CHANGELOG.md). Th
 
 | Feature | What the checks establish |
 | --- | --- |
+| Solo playtest 2 | Smith layout, two Advance rods through battery reload, pickups from all four Force chests, and native MISS duration. [Checks and observed rewards](2026-11-27-solo-update.md) |
 | Boss crafting | All 11 campaign bosses paid the right trophy in Normal and Advance. All 33 recipes produced their expected item through the smith UI. This measures reward delivery and crafting. [Campaign forge checks](2026-11-27-campaign-forge.md) |
 | Rod binding | Three caster classes charged spells from rods. Binding, replacement and recovery handled gold and book upgrades, and a bound rod survived a native save and reload. [Spellbinding checks](2026-11-27-spellbinding-and-forging.md) |
 | Sets and summons | The 65 set records with extended effects changed stats when complete and lost those bonuses when broken. Archer Summon and Dagger Dance were counted against live targets. [Equipment and summon checks](2026-11-27-campaign-forge.md) |
@@ -15,4 +16,4 @@ Earlier tests covered consumable pickup into a full bag with a matching stack, u
 
 ## Open playtests
 
-The most valuable independent checks are a Pizza Boy battery-save round trip, natural midgame and Advance class progression, and each intended solo Force chest. Test Evade and Counter under actual enemy attacks and test stacked throwables and quest hand-ins. For a report, include the release tag, emulator, class, dungeon, and what you expected and observed.
+The most valuable independent checks are a Pizza Boy battery-save round trip, natural midgame and Advance class progression, and finding each Force secret without a guide. Test Evade and Counter under actual enemy attacks and test stacked throwables and quest hand-ins. For a report, include the release tag, emulator, class, dungeon, and what you expected and observed.

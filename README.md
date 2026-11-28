@@ -2,7 +2,7 @@
 
 A solo-focused patch for **Shining Soul II (USA)** on Game Boy Advance. Bind a spellbook to a rod, turn campaign boss trophies into gear, and follow your next level from the dungeon HUD. The build also revises summon attacks, loot odds and equipment sets.
 
-**[Download the BPS patch](https://github.com/dmedina345/ShiningSoul2-Solo/releases/download/playtest-2026-11-27/ss2-hack.bps)** · [Patch notes](CHANGELOG.md) · [All 33 boss recipes](docs/boss-forge-and-sets.md)
+**[Download the BPS patch](https://github.com/dmedina345/ShiningSoul2-Solo/releases/download/playtest-2026-11-27.2/ss2-hack.bps)** · [Patch notes](CHANGELOG.md) · [All 33 boss recipes](docs/boss-forge-and-sets.md)
 
 ## Apply the patch
 
@@ -19,7 +19,9 @@ A solo-focused patch for **Shining Soul II (USA)** on Game Boy Advance. Bind a s
 | Reset a build | Press **Select on Status** for a free stat and skill refund. |
 | Bind a rod | At the smith, move an identified rod from the bag to the left tray and a compatible, identified book to the middle. Leave the right tray empty. Highlight the rod with an empty cursor and press **Select**. Each binding costs 100 carried gold. Tap attack to swing, or hold and release to cast. |
 | Swap or recover a spell | Repeat with another book to get the old one back. Use an empty middle tray to recover the book and restore the ordinary rod charge. Each operation costs 100 gold. |
-| Make trophy gear | Inspect a trophy with **Select** for its three recipes. Put the trophy and both materials on the smith’s trays in any order. Highlight an ingredient and press **Select** to preview the result. **B** returns to the bench to pay and forge. |
+| Make trophy gear | Inspect a trophy with **Select** to see all three item names and your carried materials. **Ready** means you have both pieces. Put the trophy and both materials on the smith’s trays in any order. Highlight an ingredient and press **Select** to preview the result. **B** returns to the bench to pay and forge. |
+| Specialize a Cinder Rod | After clearing Goblin Fort in Advance, put your Cinder Rod on the left tray and a second Cinder Crest in the middle. Add Mithril on the right for quicker charging, or Scale for fire resistance. Preview with **Select**, then pay at the bench. |
+| Reach a Force secret | Equip the Force Ring, face the object from the path, and hold attack. At the Cemetery tomb a small **STEP BACK** clue appears while the puzzle is active. |
 | Inspect set bonuses | With a complete set active, **hold R** on its set-detail screen for additional effects. |
 
 ## Playtest coverage
@@ -38,6 +40,7 @@ python tools/build.py --rom "path/to/Shining Soul II (USA).gba"
 
 The builder checks the base SHA-1 and writes `build/ss2-hack.gba` and `build/ss2-hack.bps`. Use `--only experience_display` for one feature or `--skip experience_display` to omit it. Give experimental builds their own output path with `--out build/experiment.gba`. Game images, saves, extracted data and emulator states belong outside version control. Distribute the BPS through release assets.
 
+- [Make your own hack with the pinned decompilation, USA symbols and inspection tools](docs/modding.md)
 - [Maintainer handoff and build checks](HANDOFF.md)
 - [Gameplay improvement review](docs/gameplay-roadmap.md)
 - [USA ROM map](docs/rom-map.md) and [emulator testing](docs/testing-in-emulator.md)

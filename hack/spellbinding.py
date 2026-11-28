@@ -12,7 +12,7 @@ def spellbinding(rom):
     """Bind or recover a compatible spellbook for 100 gold with SELECT at the smith's bench."""
     smith_inputs(rom, BINDING)
 
-    message(rom, cave(141), ["Rod left, book middle.", "Select on rod. Fee 100 gold."])
+    message(rom, cave(141), ["Rod left. Book in middle.", "Press Select to bind. 100G."])
     rom.w32(0x3d8d18 + 388 * 4, ROM_BASE + cave(141), "English smith greeting", expect=0x083b51da)
 
     def addr(index):

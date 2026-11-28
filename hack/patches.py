@@ -404,6 +404,9 @@ orb_solo:                       @ r0 = &sum_x (sum_y at +4, member count at +0x1
     ldr  r3, [r4, #4]
     adds r3, r3, r0
     str  r3, [r4, #4]
+    adds r0, r4, #0
+    adds r1, r2, #0
+    bl   PUZZLE_AIM
 done:
     pop  {r4, r5, r6}
     ldr  r3, =RETURN_ADDR
@@ -422,7 +425,10 @@ def solo_force_orb(rom):
     """Alone, the Force's light orb forms ahead of you, so the link-only secret chests can be opened solo."""
     d, g = ORB_REACH, round(ORB_REACH * 0.71)
     table = [(0, d), (-g, g), (-d, 0), (-g, -g), (0, -d), (g, -g), (d, 0), (g, g)]
+    from hack.force_secrets import reveal_force_rewards
+    aim = reveal_force_rewards(rom)
     asm = (ORB_ASM.replace("RETURN_ADDR", f"{ORB_HOOK_RETURN:#x}").replace("UDIV_ADDR", f"{UDIV:#x}")
+           .replace("PUZZLE_AIM", f"{ROM_BASE + aim:#x}")
            .replace("REACH_TABLE", "\n".join(f"    .byte {dx & 0xFF}, {dy & 0xFF}" for dx, dy in table)))
     base = ROM_BASE + ORB_CODE
     code = _assemble(asm, base)
@@ -776,6 +782,14 @@ ENABLED_EXTRA = {
     "boss_hp_bar",          # run in mGBA on a faked boss only; a fresh reader named it as the boss's health
 }
 
+def readable_misses(rom):
+    """Keep the native MISS cue visible for 36 frames after a failed accuracy roll."""
+    # Only the MISS effect task reads these immediates. Its original label rose
+    # 10 pixels in 20 frames. Slowing its rise keeps it beside the target.
+    rom.w16(0x2243a, 0x3d40, "raise MISS by a quarter pixel per frame", expect=0x3d80)
+    rom.w16(0x2244c, 0x2823, "show MISS for 36 frames", expect=0x2813)
+
+
 # name: (function, built by default?)   Order matters: add the Advance drops before changing odds.
 PATCHES = {
     "loot_advance_gets_normal_drops": (loot_advance_gets_normal_drops, True),
@@ -791,6 +805,7 @@ PATCHES = {
     "forge_gold_bonus_fix": (forge_gold_bonus_fix, True),
     "respec_on_select": (respec_on_select, True),
     "solo_force_orb": (solo_force_orb, True),
+    "readable_misses": (readable_misses, True),
     "rods_int_bows_dex": (rods_int_bows_dex, True),
     "brawler_evade_works": (brawler_evade_works, True),
     "warrior_counter_works": (warrior_counter_works, True),

@@ -1,5 +1,22 @@
 # Patch notes
 
+## 2026-11-27 · Solo playtest 2
+
+- Inspect any campaign trophy to see three named results. Each has its own ingredient line with carried/required counts. A complete recipe shows **Ready**.
+- The Cemetery, Desert pyramid, Demon’s Tower and Unknown Derelict Force puzzles now reveal their original reward chests for a solo character. Face the target from the path and hold attack. The Cemetery gives a positioning clue near its tombstone.
+- An attack that makes contact and fails its accuracy roll shows **MISS** for 36 frames, up from 20. A swing out of range stays quiet.
+- After the first Advance Goblin Fort clear, a Cinder Rod and another Cinder Crest can become a Quick Cinder Rod with Mithril or a Ward Cinder Rod with Scale. Both keep the original rod’s affix, upgrades and bound book. [Recipe guide](docs/boss-forge-and-sets.md)
+- The source release includes a pinned European decompilation, a small USA symbol file, a room inspector and a guide to making an independent patch. [Modding guide](docs/modding.md)
+
+### Playtest 2 fingerprints
+
+| File | SHA-256 |
+| --- | --- |
+| ss2-hack.bps | `3087c1d383df80d0c40210ac4b0c0f92e0b0077f6c02532e8f054a7c5f84d61b` |
+| Patched USA ROM | `e282fa72dc5ea5613a3a3205ae430fbe5ce0056f803f9cadb0aa1710ec43e7b7` |
+
+[Controlled emulator checks](docs/checks/2026-11-27-solo-update.md)
+
 ## 2026-11-27 · Solo playtest
 
 First packaged playtest. These notes cover all 35 default patches, including changes developed before this release.

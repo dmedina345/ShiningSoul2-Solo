@@ -1,6 +1,6 @@
 # Where to take the solo game next
 
-The best next playtest is a Dark Wizard trying to make a Cinder Rod after Gobovich. It exercises the new trophy, ore supply, smith and spellbinding in one trip. Record whether the player can discover the recipe, find the missing materials and get back to fighting without looking up a guide. The recommendations below are proposals.
+The best next playtest is a Dark Wizard trying to make a Cinder Rod after Gobovich. It exercises the new trophy, ore supply, smith and spellbinding in one trip. Record whether the player can discover the recipe, find the missing materials and get back to fighting without looking up a guide. Playtest 2 implements the carried counts, solo Force chest reveals, longer MISS cue and Advance Cinder choice described below. Targeted loot highlighting, recipe pinning, an ore exchange and a full menu pause remain ideas. [Playtest 2 results](checks/2026-11-27-solo-update.md)
 
 ## 1. Show what a recipe still needs
 

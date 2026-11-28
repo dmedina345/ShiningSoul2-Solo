@@ -2,9 +2,20 @@
 
 ## Using the smith
 
-Defeat a campaign boss to earn its trophy. Each clear pays one, including repeat clears. Inspect the trophy with Select to see its three recipes. The smith accepts the trophy and two listed materials in any order. With all three on the trays, highlight an ingredient and press Select to see the finished item, its requirements and bonuses. Close the preview with B. Move gold to the payment slot and confirm to forge it. The two materials can be any grade.
+Defeat a campaign boss to earn its trophy. Each clear pays one, including repeat clears. Inspect the trophy with Select. The first line names the item, the next lists the pieces in your bag over the quantity needed, and Ready appears when you have enough. Materials on the smith’s trays or in storage are outside the bag count. The smith accepts the trophy and two listed materials in any order. With all three on the trays, highlight an ingredient and press Select to see the finished item, its requirements and bonuses. Close the preview with B. Move gold to the payment slot and confirm to forge it. The two materials can be any grade.
 
 If the bag is full, the trophy lands at your feet. For Deatharte and Chaos, the game first tries an empty slot on an unlocked warehouse shelf. Keep a bag or warehouse slot free before those ending sequences.
+
+## Advance Cinder Rod
+
+Clear Goblin Fort in Advance. At the smith, place an identified Cinder Rod in the left tray, a Cinder Crest in the middle and one material in the right. Preview the result with Select, close with B, and offer gold as for a regular craft. This choice consumes the crest and material. Each base rod can specialize once. The rod retains its upgrades, affix and bound spellbook.
+
+| Right tray | Result | Fire resistance | Charge speed |
+| --- | --- | ---: | ---: |
+| Mithril | Quick Cinder Rod | +15 | +9 |
+| Scale | Ward Cinder Rod | +35 | +3 |
+
+The original Cinder Rod gives +15 fire resistance and +3 charge speed. Both specializations keep its base weapon attack.
 
 ## Recipes
 
