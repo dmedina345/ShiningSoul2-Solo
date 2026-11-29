@@ -1,18 +1,21 @@
 """Smith spellbinding. Selected rods keep their ordinary tap and use the game's own book charge paths."""
+import struct
+
+from ss2text import CHARS
 from hack.patches import ROM_BASE, _bl, _place
-from hack.equipment_rewards import BINDING, cave, piece, hook, message, smith_inputs
+from hack.equipment_rewards import BINDING, cave, smith_cave, piece, hook, message, smith_inputs
 
 # The USA rod record has six spare bytes after the equipped flag. A tagged
 # book ID occupies +10 and preserves the book's four affix/upgrade bytes at +12.
 TAG = 0xB400
-FEE = 100
+FEE = 10
 
 
 def spellbinding(rom):
-    """Bind or recover a compatible spellbook for 100 gold with SELECT at the smith's bench."""
+    """Bind or recover a compatible spellbook for 10 gold with SELECT at the smith's bench."""
     smith_inputs(rom, BINDING)
 
-    message(rom, cave(141), ["Rod left. Book in middle.", "Press Select to bind. 100G."])
+    message(rom, cave(141), ["Set a rod and book on trays.", f"Press Select to bind. {FEE}G."])
     rom.w32(0x3d8d18 + 388 * 4, ROM_BASE + cave(141), "English smith greeting", expect=0x083b51da)
 
     def addr(index):
@@ -109,51 +112,188 @@ def spellbinding(rom):
         .ltorg
     """, "read active rod binding")
 
-    piece(rom, 129, f"""
-        @ SELECT is a separate smith transaction using the native three trays.
-        push {{r0-r7, lr}}
-        ldr r4, =0x03001444
-        ldrh r1, [r4]
-        cmp r1, #4
-        bne finish
-        adds r1, r3, #0
-        ldr r2, [r1]
-        cmp r2, #6
-        bne finish
-        ldr r2, [r1, #0x1c]
-        cmp r2, #22
-        bne finish
-        ldr r2, [r1, #0x18]
-        cmp r2, #16
-        bne finish
-        ldr r2, [r1, #4]
-        cmp r2, #0
-        bne finish
-        ldr r2, [r1, #0x28]
-        lsls r2, r2, #31
-        bne finish
-        ldr r2, =0x104
-        adds r4, r1, r2
-        ldrh r0, [r4, #32]
+    # One classifier drives the bench prompt and transaction. It returns a
+    # message index in r0, the rod in r1 and the book or recovery slot in r2.
+    classify = smith_cave(72)
+    _place(rom, classify, f"""
+        push {{r4-r7, lr}}
+        ldr r1, [r0]
+        cmp r1, #6
+        bne ordinary
+        ldr r1, [r0, #0x18]
+        cmp r1, #16
+        bne ordinary
+        ldr r1, [r0, #0x1c]
+        cmp r1, #22
+        bne ordinary
+        ldr r1, [r0, #0x28]
+        movs r2, #3
+        tst r1, r2
+        bne ordinary
+        ldr r1, =0x104
+        adds r3, r0, r1
+        movs r4, #0             @ rod
+        movs r5, #0             @ book
+        movs r6, #0             @ first empty tray
+        movs r7, #3
+    scan:
+        ldrh r0, [r3]
         cmp r0, #0
-        bne finish
-        ldrh r0, [r4]
+        bne occupied
+        cmp r6, #0
+        bne next
+        adds r6, r3, #0
+        b next
+    occupied:
         cmp r0, #2
-        bne finish
-        ldrh r0, [r4, #2]
+        bne ordinary
+        ldrh r0, [r3, #2]
         ldr r1, =746
         cmp r0, r1
-        bhi finish
+        bhi ordinary
         ldr r1, =412
         muls r0, r1
         ldr r1, =0x084317b4
         ldrh r0, [r0, r1]
         cmp r0, #5
+        bne book
+        cmp r4, #0
+        bne ordinary
+        adds r4, r3, #0
+        b next
+    book:
+        cmp r0, #9
+        bne ordinary
+        cmp r5, #0
+        bne ordinary
+        adds r5, r3, #0
+    next:
+        adds r3, #16
+        subs r7, #1
+        bne scan
+        cmp r4, #0
+        beq ordinary
+        ldrb r0, [r4, #8]
+        cmp r0, #0
+        bne unidentified
+        ldrh r0, [r4, #10]
+        ldr r1, ={TAG+266}
+        subs r0, r0, r1
+        cmp r0, #125
+        bhi no_tag
+        movs r7, #1
+    no_tag:
+        cmp r5, #0
+        bne check_book
+        cmp r7, #0
+        beq add_book
+        adds r5, r6, #0
+        movs r7, #3
+        b funds
+    check_book:
+        ldrb r0, [r5, #8]
+        cmp r0, #0
+        bne unidentified
+        ldrh r0, [r5, #2]
+        bl {addr(59):#x}
+        cmp r0, #0
+        beq incompatible
+        adds r7, #1
+    funds:
+        bl 0x0805d39c
+        cmp r0, #{FEE}
+        blo poor
+        adds r0, r7, #0
+        b done
+    ordinary:
+        movs r0, #0
+        b done
+    add_book:
+        movs r0, #4
+        b done
+    unidentified:
+        movs r0, #5
+        b done
+    incompatible:
+        movs r0, #6
+        b done
+    poor:
+        movs r0, #7
+    done:
+        adds r1, r4, #0
+        adds r2, r5, #0
+        pop {{r4-r7, pc}}
+        .ltorg
+    """, "classify rods and books across all three trays")
+
+    piece(rom, 129, f"""
+        push {{r0-r7, lr}}
+        ldr r4, =0x03001444
+        ldrh r1, [r4]
+        cmp r1, #0
+        beq finish
+        ldr r2, [r3]
+        cmp r2, #6
         bne finish
-        ldr r1, =0x03001444
-        movs r2, #0
-        strh r2, [r1]
-        bl {addr(131)+64:#x}
+        ldr r2, =0x626
+        movs r5, #0
+        strh r5, [r3, r2]       @ dismiss the last receipt on the next input
+        movs r2, #4
+        tst r1, r2
+        beq finish
+        adds r0, r3, #0
+        bl {ROM_BASE+classify:#x}
+        cmp r0, #1
+        blo finish
+        cmp r0, #3
+        bhi finish              @ allow ordinary Select inspection
+        ldrh r3, [r4]
+        movs r5, #4
+        bics r3, r5
+        strh r3, [r4]
+        adds r6, r0, #0         @ transaction: bind, swap or recover
+        adds r4, r1, #0
+        adds r5, r2, #0
+        movs r0, #{FEE}
+        bl 0x0807bdbc
+        ldrh r7, [r4, #10]
+        ldr r0, ={TAG}
+        subs r7, r7, r0
+        ldr r2, [r4, #12]
+        movs r1, #0
+        cmp r6, #3
+        beq install
+        ldrh r1, [r5, #2]
+        adds r1, r1, r0
+        ldr r0, [r5, #4]
+        b store
+    install:
+        movs r0, #0
+    store:
+        strh r1, [r4, #10]
+        str r0, [r4, #12]
+        movs r0, #0
+        str r0, [r5]
+        str r0, [r5, #4]
+        str r0, [r5, #8]
+        str r0, [r5, #12]
+        cmp r6, #1
+        beq success
+        movs r0, #2
+        strh r0, [r5]
+        strh r7, [r5, #2]
+        str r2, [r5, #4]
+    success:
+        ldr r1, =0x03006590
+        ldr r1, [r1]
+        ldr r2, =0x624
+        adds r1, r1, r2
+        adds r6, #7
+        strh r6, [r1]
+        movs r0, #90
+        strh r0, [r1, #2]
+        movs r0, #0x63
+        bl 0x08058588
     finish:
         pop {{r0-r7}}
         pop {{r2}}
@@ -161,80 +301,87 @@ def spellbinding(rom):
         ldr r4, =0x03001444
         bx r2
         .ltorg
-    """, "smith bind input on the left tray")
-    _place(rom, cave(131) + 64, f"""
-        push {{lr}}
-        ldrb r0, [r4, #8]
-        cmp r0, #0
-        bne fail
-        ldrh r5, [r4, #10]
-        ldr r1, ={TAG}
-        subs r5, r5, r1
-        ldr r0, =266
-        cmp r5, r0
-        blo unbound
-        ldr r0, =391
-        cmp r5, r0
-        bls old_ready
-    unbound:
-        movs r5, #0
-    old_ready:
-        ldr r6, [r4, #12]
-        ldrh r0, [r4, #16]
-        cmp r0, #0
-        bne book
-        cmp r5, #0
-        beq fail
-        movs r7, #0
-        b funds
-    book:
-        cmp r0, #2
-        bne fail
-        ldrb r0, [r4, #24]
-        cmp r0, #0
-        bne fail
-        ldrh r7, [r4, #18]
-        adds r0, r7, #0
-        bl {addr(59):#x}
-        cmp r0, #0
-        beq fail
-        ldr r1, ={TAG}
-        adds r7, r7, r1
-    funds:
-        bl 0x0805d39c
-        cmp r0, #{FEE}
-        blo fail
-        movs r0, #{FEE}
-        bl 0x0807bdbc
-        ldr r0, [r4, #20]
-        cmp r7, #0
-        bne install
-        movs r0, #0
-    install:
-        str r0, [r4, #12]
-        strh r7, [r4, #10]
-        movs r0, #0
-        str r0, [r4, #16]
-        str r0, [r4, #20]
-        str r0, [r4, #24]
-        str r0, [r4, #28]
-        cmp r5, #0
-        beq ok
-        movs r0, #2
-        strh r0, [r4, #16]
-        strh r5, [r4, #18]
-        str r6, [r4, #20]
-    ok:
-        movs r0, #0x63
-        b sound
-    fail:
-        movs r0, #0x61
-    sound:
-        bl 0x08058588
-        pop {{pc}}
-        .ltorg
-    """, "smith bind, rebind and unbind")
+    """, "confirm a binding from the tray under the cursor")
     hook(rom, 0x7f8ec, cave(129), "19680e4c", "smith SELECT service")
+
+    # Add two halfwords to the NPC menu allocation for transient feedback.
+    rom.w32(0x84804, 0x628, "space for smith confirmation", expect=0x624)
+    _place(rom, cave(131)+64, """
+        movs r0, #0
+        str r0, [r1]
+        ldr r2, =0x624
+        str r0, [r1, r2]
+        bx lr
+        .ltorg
+    """, "initialize smith confirmation")
+    hook(rom, 0x847fc, cave(131)+64, "00200860", "clear smith message on entry")
+
+    prompts = [
+        f"Select to bind  {FEE}G", f"Select to swap  {FEE}G", f"Select to unbind  {FEE}G",
+        "Add a spellbook to a tray", "Identify the gear first", "Cannot use this spellbook",
+        f"Need {FEE}G in your bag", "Spell bound to rod", "Spell swapped", "Spellbook recovered",
+    ]
+    glyph = {ch: n for n, ch in CHARS.items()}
+    glyph.update({str(n): 0x41 + n for n in range(10)})
+    blob = bytearray(4 * len(prompts))
+    offset = (len(rom.data) + 3) & ~3
+    for i, prompt in enumerate(prompts):
+        assert len(prompt) <= 28
+        struct.pack_into("<I", blob, i * 4, ROM_BASE + offset + len(blob))
+        units = [glyph[ch] for ch in prompt] + [0xfffd]
+        blob.extend(struct.pack(f"<{len(units)}H", *units))
+    blob.extend(bytes(-len(blob) % 4))
+    rom.write(len(rom.data), bytes(offset-len(rom.data))+blob, "smith action labels", expect=b"")
+    display = smith_cave(97)
+    _place(rom, display, f"""
+        push {{r0-r6, lr}}
+        ldr r0, =0x03006590
+        ldr r0, [r0]
+        ldr r1, [r0]
+        cmp r1, #6
+        bne native
+        ldr r1, [r0, #0x18]
+        cmp r1, #16
+        bne native
+        ldr r1, =0x624
+        adds r4, r0, r1
+        ldrh r2, [r4, #2]
+        cmp r2, #0
+        beq classify
+        subs r2, #1
+        strh r2, [r4, #2]
+        ldrh r0, [r4]
+        b draw
+    classify:
+        bl {ROM_BASE+classify:#x}
+        cmp r0, #0
+        beq native
+    draw:
+        subs r0, #1
+        lsls r0, r0, #2
+        ldr r1, ={ROM_BASE+offset:#x}
+        ldr r4, [r1, r0]
+        adds r0, r4, #0
+        ldr r3, =0x0801a1c9
+        bl via
+        lsrs r0, r0, #1
+        movs r1, #15
+        subs r1, r1, r0
+        adds r0, r4, #0
+        movs r2, #18
+        ldr r3, =0x08019f45
+        bl via
+        add sp, #16
+        pop {{r4-r6, pc}}
+    native:
+        pop {{r0-r3}}
+        bl 0x0805ffc0
+        pop {{r4-r6, pc}}
+    via:
+        bx r3
+        .ltorg
+    """, "show the binding action or result at the bench")
+    hook(rom, 0x82ab2, display, _bl(0x82ab2, 0x5ffc0).hex(), "smith contextual footer")
 
     # Only charge-related reads are virtualized. The melee/contact/stat
     # paths still see a rod. Preserve every live register across mid-block calls.

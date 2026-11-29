@@ -223,5 +223,4 @@ Bonus type codes (from the accessory table, matching item descriptions): 1 STR, 
 | `tools/emu.py` | Presses buttons in a running mGBA window and saves screenshots, without taking focus |
 | `tools/gdb.py` | Reads and writes the running game's memory (mGBA started with `-g`) |
 
-`build/` holds text and data pulled from the ROM. It is git-ignored along with the ROM: nothing
-from the game itself goes into the repo, only our tools and notes.
+The [published table exports](../references/usa-tables/) cover the original USA game and the Solo build. Use the tools above with your own dump to extract the script and inspect other ROM data. Local output goes in the ignored `build/` directory.

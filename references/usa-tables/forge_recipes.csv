@@ -1,0 +1,453 @@
+pattern,ordered_subtypes,materials,table_usa_addr,"tier_(sum 100-299=0, 300-499=1, >=500=2)",slot,entry_usa_addr,entry_file_offset,item_type,item_id,item_name
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,0,0x08541010,0x541010,2,424,Elemental Sword
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,1,0x08541014,0x541014,2,454,Heat Axe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,2,0x08541018,0x541018,2,484,Gale Lance
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,3,0x0854101C,0x54101c,2,514,Gale Bow
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,4,0x08541020,0x541020,2,544,Lashing Flail
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,5,0x08541024,0x541024,2,574,Mace Rod
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,6,0x08541028,0x541028,2,604,Sharp Knife
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,7,0x0854102C,0x54102c,2,634,Beast Claw
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,8,0x08541030,0x541030,3,91,Mithril Armor
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,9,0x08541034,0x541034,3,61,Mithril Robe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,10,0x08541038,0x541038,4,90,Mithril Helm
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,11,0x0854103C,0x54103c,4,60,Mithril Hood
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,12,0x08541040,0x541040,5,98,Mithril Gloves
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 0,13,0x08541044,0x541044,5,128,Mithril Shield
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,0,0x08541048,0x541048,2,425,Shiva Sword
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,1,0x0854104C,0x54104c,2,455,Giant Axe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,2,0x08541050,0x541050,2,485,Holy Lance
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,3,0x08541054,0x541054,2,515,Sonic Bow
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,4,0x08541058,0x541058,2,545,Holy Flail
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,5,0x0854105C,0x54105c,2,575,Milky Rod
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,6,0x08541060,0x541060,2,605,Butterfly Knife
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,7,0x08541064,0x541064,2,635,Tiger Claw
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,8,0x08541068,0x541068,3,92,Eternal Armor
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,9,0x0854106C,0x54106c,3,62,Tribal Robe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,10,0x08541070,0x541070,4,91,Impulse Helm
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,11,0x08541074,0x541074,4,61,Zephyr Hood
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,12,0x08541078,0x541078,5,99,Royal Gloves
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 1,13,0x0854107C,0x54107c,5,129,Fortress Shield
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,0,0x08541080,0x541080,2,426,Levatine
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,1,0x08541084,0x541084,2,456,Dragon Axe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,2,0x08541088,0x541088,2,486,Dragoon Lance
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,3,0x0854108C,0x54108c,2,516,Lunar Bow
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,4,0x08541090,0x541090,2,546,Crushing Flail
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,5,0x08541094,0x541094,2,576,Alchemy Rod
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,6,0x08541098,0x541098,2,606,Assassin Knife
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,7,0x0854109C,0x54109c,2,636,Berserk Claw
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,8,0x085410A0,0x5410a0,3,93,Crusade Armor
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,9,0x085410A4,0x5410a4,3,63,Grace Robe
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,10,0x085410A8,0x5410a8,4,92,Helm of Bravery
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,11,0x085410AC,0x5410ac,4,62,Adept Hood
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,12,0x085410B0,0x5410b0,5,100,Illusion Gloves
+1,000,Mithril+Mithril+Mithril,0x08541010,tier 2,13,0x085410B4,0x5410b4,5,130,Hero's Shield
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,0,0x085410B8,0x5410b8,2,427,Murasame
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,1,0x085410BC,0x5410bc,2,457,Executioner
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,2,0x085410C0,0x5410c0,2,487,Ruinous Lance
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,3,0x085410C4,0x5410c4,2,517,Diabolic Bow
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,4,0x085410C8,0x5410c8,2,547,Unholy Flail
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,5,0x085410CC,0x5410cc,2,577,Grave Digger
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,6,0x085410D0,0x5410d0,2,607,Will Knife
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,7,0x085410D4,0x5410d4,2,637,Deadly Claw
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,8,0x085410D8,0x5410d8,3,94,Black Armor
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,9,0x085410DC,0x5410dc,3,64,Mortal Robe
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,10,0x085410E0,0x5410e0,4,93,Black Helm
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,11,0x085410E4,0x5410e4,4,63,Unlucky Hood
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,12,0x085410E8,0x5410e8,5,101,Killer Gloves
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 0,13,0x085410EC,0x5410ec,5,131,Black Shield
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,0,0x085410F0,0x5410f0,2,428,Muramasa
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,1,0x085410F4,0x5410f4,2,458,Cursed Axe
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,2,0x085410F8,0x5410f8,2,488,Dark Lord Spear
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,3,0x085410FC,0x5410fc,2,518,Blood Bow
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,4,0x08541100,0x541100,2,548,Death Flail
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,5,0x08541104,0x541104,2,578,Nether Rod
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,6,0x08541108,0x541108,2,608,Blood Knife
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,7,0x0854110C,0x54110c,2,638,Demon Claw
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,8,0x08541110,0x541110,3,95,Malice Armor
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,9,0x08541114,0x541114,3,65,Greed Robe
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,10,0x08541118,0x541118,4,94,Dread Helm
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,11,0x0854111C,0x54111c,4,64,Eclipse Hood
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,12,0x08541120,0x541120,5,102,Crypt Gloves
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 1,13,0x08541124,0x541124,5,132,Bane Shield
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,0,0x08541128,0x541128,2,429,Darkside Sword
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,1,0x0854112C,0x54112c,2,459,Evil Axe
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,2,0x08541130,0x541130,2,489,Devil Lance
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,3,0x08541134,0x541134,2,519,Cantarela Bow
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,4,0x08541138,0x541138,2,549,Evil Flail
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,5,0x0854113C,0x54113c,2,579,Demon Rod
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,6,0x08541140,0x541140,2,609,Demon Knife
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,7,0x08541144,0x541144,2,639,Foxglove Claw
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,8,0x08541148,0x541148,3,96,Evil Armor
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,9,0x0854114C,0x54114c,3,66,Demon Robe
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,10,0x08541150,0x541150,4,95,Evil Helm
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,11,0x08541154,0x541154,4,65,Demon Hood
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,12,0x08541158,0x541158,5,103,Demon Gloves
+2,222,Dark Matter+Dark Matter+Dark Matter,0x085410B8,tier 2,13,0x0854115C,0x54115c,5,133,Banishing Shield
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,0,0x08541160,0x541160,2,430,Masamune
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,1,0x08541164,0x541164,2,460,Buster Halberd
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,2,0x08541168,0x541168,2,490,Mercurius Spear
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,3,0x0854116C,0x54116c,2,520,Doppler Bow
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,4,0x08541170,0x541170,2,550,Alabaster Flail
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,5,0x08541174,0x541174,2,580,Eternal Wand
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,6,0x08541178,0x541178,2,610,Fairy Knife
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,7,0x0854117C,0x54117c,2,640,Justice Claw
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,8,0x08541180,0x541180,3,97,Force Armor
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,9,0x08541184,0x541184,3,67,Solar Robe
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,10,0x08541188,0x541188,4,96,Force Helm
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,11,0x0854118C,0x54118c,4,66,Lucky Hood
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,12,0x08541190,0x541190,5,104,Justice Gloves
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 0,13,0x08541194,0x541194,5,134,Force Shield
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,0,0x08541198,0x541198,2,431,Soul Blade
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,1,0x0854119C,0x54119c,2,461,Soul Axe
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,2,0x085411A0,0x5411a0,2,491,Soul Lance
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,3,0x085411A4,0x5411a4,2,521,Soul Bow
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,4,0x085411A8,0x5411a8,2,551,Soul Flail
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,5,0x085411AC,0x5411ac,2,581,Soul Rod
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,6,0x085411B0,0x5411b0,2,611,Soul Knife
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,7,0x085411B4,0x5411b4,2,641,Soul Claw
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,8,0x085411B8,0x5411b8,3,98,Order Armor
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,9,0x085411BC,0x5411bc,3,68,Soul Robe
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,10,0x085411C0,0x5411c0,4,97,Holy Light Helm
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,11,0x085411C4,0x5411c4,4,67,Soul Cap
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,12,0x085411C8,0x5411c8,5,105,Soul Gloves
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 1,13,0x085411CC,0x5411cc,5,135,Reflex Shield
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,0,0x085411D0,0x5411d0,2,432,Lord's Sword
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,1,0x085411D4,0x5411d4,2,462,Apollo Axe
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,2,0x085411D8,0x5411d8,2,492,Hozon Lance
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,3,0x085411DC,0x5411dc,2,522,Sagittarius Bow
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,4,0x085411E0,0x5411e0,2,552,Ark Flail
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,5,0x085411E4,0x5411e4,2,582,Will Rod
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,6,0x085411E8,0x5411e8,2,612,Ripper Knife
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,7,0x085411EC,0x5411ec,2,642,Gehenna Claw
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,8,0x085411F0,0x5411f0,3,99,Glorious Armor
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,9,0x085411F4,0x5411f4,3,69,Saint Robe
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,10,0x085411F8,0x5411f8,4,98,Glorious Helm
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,11,0x085411FC,0x5411fc,4,68,Saint Hood
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,12,0x08541200,0x541200,5,106,Saint Gloves
+3,111,Orihalcon+Orihalcon+Orihalcon,0x08541160,tier 2,13,0x08541204,0x541204,5,136,Divine Shield
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,0,0x08541208,0x541208,2,433,Chaos Sword 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,1,0x0854120C,0x54120c,2,463,Chaos Axe 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,2,0x08541210,0x541210,2,493,Chaos Spear 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,3,0x08541214,0x541214,2,523,Chaos Bow 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,4,0x08541218,0x541218,2,553,Chaos Flail 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,5,0x0854121C,0x54121c,2,583,Chaos Rod 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,6,0x08541220,0x541220,2,613,Chaos Knife 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,7,0x08541224,0x541224,2,643,Chaos Claw 1
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,8,0x08541228,0x541228,3,100,Burial Armor
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,9,0x0854122C,0x54122c,3,70,Burial Robe
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,10,0x08541230,0x541230,4,99,Burial Helm
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,11,0x08541234,0x541234,4,69,Burial Hood
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,12,0x08541238,0x541238,5,107,Burial Gloves
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 0,13,0x0854123C,0x54123c,5,137,Burial Shield
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,0,0x08541240,0x541240,2,434,Chaos Sword 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,1,0x08541244,0x541244,2,464,Chaos Axe 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,2,0x08541248,0x541248,2,494,Chaos Spear 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,3,0x0854124C,0x54124c,2,524,Chaos Bow 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,4,0x08541250,0x541250,2,554,Chaos Flail 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,5,0x08541254,0x541254,2,584,Chaos Rod 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,6,0x08541258,0x541258,2,614,Chaos Knife 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,7,0x0854125C,0x54125c,2,644,Chaos Claw 2
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,8,0x08541260,0x541260,3,101,Ritual Armor
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,9,0x08541264,0x541264,3,71,Ritual Robe
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,10,0x08541268,0x541268,4,100,Ritual Helm
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,11,0x0854126C,0x54126c,4,70,Ritual Hood
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,12,0x08541270,0x541270,5,108,Ritual Gloves
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 1,13,0x08541274,0x541274,5,138,Ritual Shield
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,0,0x08541278,0x541278,2,435,Chaos Sword 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,1,0x0854127C,0x54127c,2,465,Chaos Axe 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,2,0x08541280,0x541280,2,495,Chaos Spear 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,3,0x08541284,0x541284,2,525,Chaos Bow 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,4,0x08541288,0x541288,2,555,Chaos Flail 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,5,0x0854128C,0x54128c,2,585,Chaos Rod 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,6,0x08541290,0x541290,2,615,Chaos Knife 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,7,0x08541294,0x541294,2,645,Chaos Claw 3
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,8,0x08541298,0x541298,3,102,Apostate Armor
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,9,0x0854129C,0x54129c,3,72,Apostate Robe
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,10,0x085412A0,0x5412a0,4,101,Apostate Helm
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,11,0x085412A4,0x5412a4,4,71,Apostate Hood
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,12,0x085412A8,0x5412a8,5,109,Apostate Gloves
+4,"all-distinct(0,1,2)",any order of Mithril+Orihalcon+Dark Matter (first-slot-distinct),0x08541208,tier 2,13,0x085412AC,0x5412ac,5,139,Apostate Shield
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,0,0x085412B0,0x5412b0,2,436,Fire Sword 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,1,0x085412B4,0x5412b4,2,466,Fire Axe 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,2,0x085412B8,0x5412b8,2,496,Fire Spear 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,3,0x085412BC,0x5412bc,2,526,Fire Bow 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,4,0x085412C0,0x5412c0,2,556,Fire Flail 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,5,0x085412C4,0x5412c4,2,586,Fire Rod 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,6,0x085412C8,0x5412c8,2,616,Fire Knife 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 0,7,0x085412CC,0x5412cc,2,646,Fire Claw 1
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,0,0x085412D0,0x5412d0,2,437,Fire Sword 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,1,0x085412D4,0x5412d4,2,467,Fire Axe 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,2,0x085412D8,0x5412d8,2,497,Fire Spear 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,3,0x085412DC,0x5412dc,2,527,Fire Bow 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,4,0x085412E0,0x5412e0,2,557,Fire Flail 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,5,0x085412E4,0x5412e4,2,587,Fire Rod 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,6,0x085412E8,0x5412e8,2,617,Fire Knife 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 1,7,0x085412EC,0x5412ec,2,647,Fire Claw 2
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,0,0x085412F0,0x5412f0,2,438,Fire Sword 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,1,0x085412F4,0x5412f4,2,468,Fire Axe 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,2,0x085412F8,0x5412f8,2,498,Fire Spear 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,3,0x085412FC,0x5412fc,2,528,Fire Bow 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,4,0x08541300,0x541300,2,558,Fire Flail 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,5,0x08541304,0x541304,2,588,Fire Rod 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,6,0x08541308,0x541308,2,618,Fire Knife 3
+5,020,Mithril+Dark Matter+Mithril,0x085412B0,tier 2,7,0x0854130C,0x54130c,2,648,Fire Claw 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,0,0x08541310,0x541310,2,439,Ice Blade 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,1,0x08541314,0x541314,2,469,Ice Axe 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,2,0x08541318,0x541318,2,499,Ice Spear 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,3,0x0854131C,0x54131c,2,529,Ice Bow 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,4,0x08541320,0x541320,2,559,Ice Flail 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,5,0x08541324,0x541324,2,589,Ice Rod 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,6,0x08541328,0x541328,2,619,Ice Knife 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 0,7,0x0854132C,0x54132c,2,649,Ice Claw 1
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,0,0x08541330,0x541330,2,440,Ice Blade 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,1,0x08541334,0x541334,2,470,Ice Axe 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,2,0x08541338,0x541338,2,500,Ice Spear 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,3,0x0854133C,0x54133c,2,530,Ice Bow 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,4,0x08541340,0x541340,2,560,Ice Flail 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,5,0x08541344,0x541344,2,590,Ice Rod 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,6,0x08541348,0x541348,2,620,Ice Knife 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 1,7,0x0854134C,0x54134c,2,650,Ice Claw 2
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,0,0x08541350,0x541350,2,441,Ice Blade 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,1,0x08541354,0x541354,2,471,Ice Axe 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,2,0x08541358,0x541358,2,501,Ice Spear 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,3,0x0854135C,0x54135c,2,531,Ice Bow 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,4,0x08541360,0x541360,2,561,Ice Flail 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,5,0x08541364,0x541364,2,591,Ice Rod 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,6,0x08541368,0x541368,2,621,Ice Knife 3
+6,101,Orihalcon+Mithril+Orihalcon,0x08541310,tier 2,7,0x0854136C,0x54136c,2,651,Ice Claw 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,0,0x08541370,0x541370,2,442,Bolt Sword 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,1,0x08541374,0x541374,2,472,Bolt Axe 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,2,0x08541378,0x541378,2,502,Bolt Spear 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,3,0x0854137C,0x54137c,2,532,Bolt Bow 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,4,0x08541380,0x541380,2,562,Bolt Flail 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,5,0x08541384,0x541384,2,592,Bolt Rod 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,6,0x08541388,0x541388,2,622,Bolt Knife 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 0,7,0x0854138C,0x54138c,2,652,Bolt Claw 1
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,0,0x08541390,0x541390,2,443,Bolt Sword 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,1,0x08541394,0x541394,2,473,Bolt Axe 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,2,0x08541398,0x541398,2,503,Bolt Spear 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,3,0x0854139C,0x54139c,2,533,Bolt Bow 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,4,0x085413A0,0x5413a0,2,563,Bolt Flail 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,5,0x085413A4,0x5413a4,2,593,Bolt Rod 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,6,0x085413A8,0x5413a8,2,623,Bolt Knife 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 1,7,0x085413AC,0x5413ac,2,653,Bolt Claw 2
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,0,0x085413B0,0x5413b0,2,444,Bolt Sword 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,1,0x085413B4,0x5413b4,2,474,Bolt Axe 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,2,0x085413B8,0x5413b8,2,504,Bolt Spear 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,3,0x085413BC,0x5413bc,2,534,Bolt Bow 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,4,0x085413C0,0x5413c0,2,564,Bolt Flail 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,5,0x085413C4,0x5413c4,2,594,Bolt Rod 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,6,0x085413C8,0x5413c8,2,624,Bolt Knife 3
+7,010,Mithril+Orihalcon+Mithril,0x08541370,tier 2,7,0x085413CC,0x5413cc,2,654,Bolt Claw 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,0,0x085413D0,0x5413d0,2,445,Shining Sword 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,1,0x085413D4,0x5413d4,2,475,Shining Axe 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,2,0x085413D8,0x5413d8,2,505,Shining Spear 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,3,0x085413DC,0x5413dc,2,535,Shining Bow 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,4,0x085413E0,0x5413e0,2,565,Shining Flail 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,5,0x085413E4,0x5413e4,2,595,Shining Rod 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,6,0x085413E8,0x5413e8,2,625,Shining Knife 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 0,7,0x085413EC,0x5413ec,2,655,Shining Claw 1
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,0,0x085413F0,0x5413f0,2,446,Shining Sword 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,1,0x085413F4,0x5413f4,2,476,Shining Axe 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,2,0x085413F8,0x5413f8,2,506,Shining Spear 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,3,0x085413FC,0x5413fc,2,536,Shining Bow 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,4,0x08541400,0x541400,2,566,Shining Flail 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,5,0x08541404,0x541404,2,596,Shining Rod 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,6,0x08541408,0x541408,2,626,Shining Knife 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 1,7,0x0854140C,0x54140c,2,656,Shining Claw 2
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,0,0x08541410,0x541410,2,447,Shining Sword 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,1,0x08541414,0x541414,2,477,Shining Axe 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,2,0x08541418,0x541418,2,507,Shining Spear 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,3,0x0854141C,0x54141c,2,537,Shining Bow 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,4,0x08541420,0x541420,2,567,Shining Flail 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,5,0x08541424,0x541424,2,597,Shining Rod 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,6,0x08541428,0x541428,2,627,Shining Knife 3
+8,121,Orihalcon+Dark Matter+Orihalcon,0x085413D0,tier 2,7,0x0854142C,0x54142c,2,657,Shining Claw 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,0,0x08541430,0x541430,2,448,Darkness Sword 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,1,0x08541434,0x541434,2,478,Darkness Axe 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,2,0x08541438,0x541438,2,508,Darkness Spear 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,3,0x0854143C,0x54143c,2,538,Darkness Bow 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,4,0x08541440,0x541440,2,568,Darkness Flail 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,5,0x08541444,0x541444,2,598,Darkness Rod 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,6,0x08541448,0x541448,2,628,Darkness Knife 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 0,7,0x0854144C,0x54144c,2,658,Darkness Claw 1
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,0,0x08541450,0x541450,2,449,Darkness Sword 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,1,0x08541454,0x541454,2,479,Darkness Axe 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,2,0x08541458,0x541458,2,509,Darkness Spear 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,3,0x0854145C,0x54145c,2,539,Darkness Bow 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,4,0x08541460,0x541460,2,569,Darkness Flail 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,5,0x08541464,0x541464,2,599,Darkness Rod 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,6,0x08541468,0x541468,2,629,Darkness Knife 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 1,7,0x0854146C,0x54146c,2,659,Darkness Claw 2
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,0,0x08541470,0x541470,2,450,Darkness Sword 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,1,0x08541474,0x541474,2,480,Darkness Axe 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,2,0x08541478,0x541478,2,510,Darkness Spear 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,3,0x0854147C,0x54147c,2,540,Darkness Bow 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,4,0x08541480,0x541480,2,570,Darkness Flail 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,5,0x08541484,0x541484,2,600,Darkness Rod 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,6,0x08541488,0x541488,2,630,Darkness Knife 3
+9,212,Dark Matter+Orihalcon+Dark Matter,0x08541430,tier 2,7,0x0854148C,0x54148c,2,660,Darkness Claw 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,0,0x08541490,0x541490,2,451,Venom Sword 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,1,0x08541494,0x541494,2,481,Venom Axe 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,2,0x08541498,0x541498,2,511,Venom Spear 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,3,0x0854149C,0x54149c,2,541,Venom Bow 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,4,0x085414A0,0x5414a0,2,571,Venom Flail 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,5,0x085414A4,0x5414a4,2,601,Venom Rod 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,6,0x085414A8,0x5414a8,2,631,Venom Knife 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 0,7,0x085414AC,0x5414ac,2,661,Venom Claw 1
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,0,0x085414B0,0x5414b0,2,452,Venom Sword 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,1,0x085414B4,0x5414b4,2,482,Venom Axe 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,2,0x085414B8,0x5414b8,2,512,Venom Spear 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,3,0x085414BC,0x5414bc,2,542,Venom Bow 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,4,0x085414C0,0x5414c0,2,572,Venom Flail 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,5,0x085414C4,0x5414c4,2,602,Venom Rod 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,6,0x085414C8,0x5414c8,2,632,Venom Knife 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 1,7,0x085414CC,0x5414cc,2,662,Venom Claw 2
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,0,0x085414D0,0x5414d0,2,453,Venom Sword 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,1,0x085414D4,0x5414d4,2,483,Venom Axe 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,2,0x085414D8,0x5414d8,2,513,Venom Spear 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,3,0x085414DC,0x5414dc,2,543,Venom Bow 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,4,0x085414E0,0x5414e0,2,573,Venom Flail 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,5,0x085414E4,0x5414e4,2,603,Venom Rod 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,6,0x085414E8,0x5414e8,2,633,Venom Knife 3
+10,202,Dark Matter+Mithril+Dark Matter,0x08541490,tier 2,7,0x085414EC,0x5414ec,2,663,Venom Claw 3
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 0,0,0x085414F0,0x5414f0,3,103,Flame Armor
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 0,1,0x085414F4,0x5414f4,3,73,Flame Robe
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 0,2,0x085414F8,0x5414f8,5,140,Flame Shield
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 1,0,0x085414FC,0x5414fc,3,104,Burning Armor
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 1,1,0x08541500,0x541500,3,74,Burning Robe
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 1,2,0x08541504,0x541504,5,141,Burning Shield
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 2,0,0x08541508,0x541508,3,105,Phoenix Armor
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 2,1,0x0854150C,0x54150c,3,75,Phoenix Robe
+11,002,Mithril+Mithril+Dark Matter,0x085414F0,tier 2,2,0x08541510,0x541510,5,142,Phoenix Shield
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 0,0,0x08541514,0x541514,3,106,Ice Armor
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 0,1,0x08541518,0x541518,3,76,Ice Robe
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 0,2,0x0854151C,0x54151c,5,143,Ice Shield
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 1,0,0x08541520,0x541520,3,107,Frost Armor
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 1,1,0x08541524,0x541524,3,77,Frost Robe
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 1,2,0x08541528,0x541528,5,144,Frost Shield
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 2,0,0x0854152C,0x54152c,3,108,Blizzard Armor
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 2,1,0x08541530,0x541530,3,78,Blizzard Robe
+12,110,Orihalcon+Orihalcon+Mithril,0x08541514,tier 2,2,0x08541534,0x541534,5,145,Blizzard Shield
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 0,0,0x08541538,0x541538,3,109,Thunder Armor
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 0,1,0x0854153C,0x54153c,3,79,Thunder Robe
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 0,2,0x08541540,0x541540,5,146,Thunder Shield
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 1,0,0x08541544,0x541544,3,110,Plasma Armor
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 1,1,0x08541548,0x541548,3,80,Plasma Robe
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 1,2,0x0854154C,0x54154c,5,147,Plasma Shield
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 2,0,0x08541550,0x541550,3,111,Spark Armor
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 2,1,0x08541554,0x541554,3,81,Spark Robe
+13,001,Mithril+Mithril+Orihalcon,0x08541538,tier 2,2,0x08541558,0x541558,5,148,Spark Shield
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 0,0,0x0854155C,0x54155c,3,112,Celestial Armor
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 0,1,0x08541560,0x541560,3,82,Celestial Robe
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 0,2,0x08541564,0x541564,5,149,Celestial Shield
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 1,0,0x08541568,0x541568,3,113,Lunar Armor
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 1,1,0x0854156C,0x54156c,3,83,Lunar Robe
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 1,2,0x08541570,0x541570,5,150,Lunar Shield
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 2,0,0x08541574,0x541574,3,114,Solar Armor
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 2,1,0x08541578,0x541578,3,84,Solar Robe
+14,112,Orihalcon+Orihalcon+Dark Matter,0x0854155C,tier 2,2,0x0854157C,0x54157c,5,151,Solar Shield
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 0,0,0x08541580,0x541580,3,115,Shadow Armor
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 0,1,0x08541584,0x541584,3,85,Shadow Robe
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 0,2,0x08541588,0x541588,5,152,Shadow Shield
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 1,0,0x0854158C,0x54158c,3,116,WeiB Armor
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 1,1,0x08541590,0x541590,3,86,WeiB Robe
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 1,2,0x08541594,0x541594,5,153,WeiB Shield
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 2,0,0x08541598,0x541598,3,117,Hatred Armor
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 2,1,0x0854159C,0x54159c,3,87,Hatred Robe
+15,221,Dark Matter+Dark Matter+Orihalcon,0x08541580,tier 2,2,0x085415A0,0x5415a0,5,154,Hatred Shield
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 0,0,0x085415A4,0x5415a4,3,118,Poison Armor
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 0,1,0x085415A8,0x5415a8,3,88,Poison Robe
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 0,2,0x085415AC,0x5415ac,5,155,Poison Shield
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 1,0,0x085415B0,0x5415b0,3,119,Nox Armor
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 1,1,0x085415B4,0x5415b4,3,89,Nox Robe
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 1,2,0x085415B8,0x5415b8,5,156,Nox Shield
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 2,0,0x085415BC,0x5415bc,3,120,Deadly Armor
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 2,1,0x085415C0,0x5415c0,3,90,Deadly Robe
+16,220,Dark Matter+Dark Matter+Mithril,0x085415A4,tier 2,2,0x085415C4,0x5415c4,5,157,Deadly Shield
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 0,0,0x085415C8,0x5415c8,4,102,Flame Helm
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 0,1,0x085415CC,0x5415cc,4,72,Flame Hood
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 0,2,0x085415D0,0x5415d0,5,110,Flame Gloves
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 1,0,0x085415D4,0x5415d4,4,103,Burning Helm
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 1,1,0x085415D8,0x5415d8,4,73,Burning Hood
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 1,2,0x085415DC,0x5415dc,5,111,Burning Gloves
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 2,0,0x085415E0,0x5415e0,4,104,Phoenix Helm
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 2,1,0x085415E4,0x5415e4,4,74,Phoenix Hood
+17,200,Dark Matter+Mithril+Mithril,0x085415C8,tier 2,2,0x085415E8,0x5415e8,5,112,Phoenix Gloves
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 0,0,0x085415EC,0x5415ec,4,105,Ice Helm
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 0,1,0x085415F0,0x5415f0,4,75,Ice Hood
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 0,2,0x085415F4,0x5415f4,5,113,Ice Gloves
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 1,0,0x085415F8,0x5415f8,4,106,Frost Helm
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 1,1,0x085415FC,0x5415fc,4,76,Frost Hood
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 1,2,0x08541600,0x541600,5,114,Frost Gloves
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 2,0,0x08541604,0x541604,4,107,Blizzard Helm
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 2,1,0x08541608,0x541608,4,77,Blizzard Hood
+18,011,Mithril+Orihalcon+Orihalcon,0x085415EC,tier 2,2,0x0854160C,0x54160c,5,115,Blizzard Gloves
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 0,0,0x08541610,0x541610,4,108,Thunder Helm
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 0,1,0x08541614,0x541614,4,78,Thunder Hood
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 0,2,0x08541618,0x541618,5,116,Thunder Gloves
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 1,0,0x0854161C,0x54161c,4,109,Plasma Helm
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 1,1,0x08541620,0x541620,4,79,Plasma Hood
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 1,2,0x08541624,0x541624,5,117,Plasma Gloves
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 2,0,0x08541628,0x541628,4,110,Spark Helm
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 2,1,0x0854162C,0x54162c,4,80,Spark Hood
+19,100,Orihalcon+Mithril+Mithril,0x08541610,tier 2,2,0x08541630,0x541630,5,118,Spark Gloves
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 0,0,0x08541634,0x541634,4,111,Celestial Helm
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 0,1,0x08541638,0x541638,4,81,Celestial Hood
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 0,2,0x0854163C,0x54163c,5,119,Celestial Gloves
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 1,0,0x08541640,0x541640,4,112,Lunar Helm
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 1,1,0x08541644,0x541644,4,82,Lunar Hood
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 1,2,0x08541648,0x541648,5,120,Lunar Gloves
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 2,0,0x0854164C,0x54164c,4,113,Solar Helm
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 2,1,0x08541650,0x541650,4,83,Solar Hood
+20,211,Dark Matter+Orihalcon+Orihalcon,0x08541634,tier 2,2,0x08541654,0x541654,5,121,Solar Gloves
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 0,0,0x08541658,0x541658,4,114,Shadow Helm
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 0,1,0x0854165C,0x54165c,4,84,Shadow Hood
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 0,2,0x08541660,0x541660,5,122,Shadow Gloves
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 1,0,0x08541664,0x541664,4,115,WeiB Helm
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 1,1,0x08541668,0x541668,4,85,WeiB Hood
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 1,2,0x0854166C,0x54166c,5,123,WeiB Gloves
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 2,0,0x08541670,0x541670,4,116,Hatred Helm
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 2,1,0x08541674,0x541674,4,86,Hatred Hood
+21,122,Orihalcon+Dark Matter+Dark Matter,0x08541658,tier 2,2,0x08541678,0x541678,5,124,Hatred Gloves
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 0,0,0x0854167C,0x54167c,4,117,Poison Helm
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 0,1,0x08541680,0x541680,4,87,Poison Hood
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 0,2,0x08541684,0x541684,5,125,Poison Gloves
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 1,0,0x08541688,0x541688,4,118,Nox Helm
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 1,1,0x0854168C,0x54168c,4,88,Nox Hood
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 1,2,0x08541690,0x541690,5,126,Nox Gloves
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 2,0,0x08541694,0x541694,4,119,Deadly Helm
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 2,1,0x08541698,0x541698,4,89,Deadly Hood
+22,022,Mithril+Dark Matter+Dark Matter,0x0854167C,tier 2,2,0x0854169C,0x54169c,5,127,Deadly Gloves
+23,333,Bone+Bone+Bone,0x085416A0,"sum<100 (row0, no offset)",0,0x085416A0,0x5416a0,3,121,Bone Armor
+23,333,Bone+Bone+Bone,0x085416A0,"sum<100 (row0, no offset)",1,0x085416A4,0x5416a4,4,120,Bone Helm
+23,333,Bone+Bone+Bone,0x085416A0,"sum<100 (row0, no offset)",2,0x085416A8,0x5416a8,5,158,Bone Gloves
+23,333,Bone+Bone+Bone,0x085416A0,"sum<100 (row0, no offset)",3,0x085416AC,0x5416ac,5,166,Bone Shield
+23,333,Bone+Bone+Bone,0x085416A0,tier 0 (row 1),0,0x085416B0,0x5416b0,3,122,Skeletal Armor
+23,333,Bone+Bone+Bone,0x085416A0,tier 0 (row 1),1,0x085416B4,0x5416b4,4,121,Skeletal Helm
+23,333,Bone+Bone+Bone,0x085416A0,tier 0 (row 1),2,0x085416B8,0x5416b8,5,159,Skeletal Gloves
+23,333,Bone+Bone+Bone,0x085416A0,tier 0 (row 1),3,0x085416BC,0x5416bc,5,167,Skeletal Shield
+23,333,Bone+Bone+Bone,0x085416A0,tier 1 (row 2),0,0x085416C0,0x5416c0,3,123,Ivory Armor
+23,333,Bone+Bone+Bone,0x085416A0,tier 1 (row 2),1,0x085416C4,0x5416c4,4,122,Ivory Helm
+23,333,Bone+Bone+Bone,0x085416A0,tier 1 (row 2),2,0x085416C8,0x5416c8,5,160,Ivory Gloves
+23,333,Bone+Bone+Bone,0x085416A0,tier 1 (row 2),3,0x085416CC,0x5416cc,5,168,Ivory Shield
+23,333,Bone+Bone+Bone,0x085416A0,tier 2 (row 3),0,0x085416D0,0x5416d0,3,124,Fiend Armor
+23,333,Bone+Bone+Bone,0x085416A0,tier 2 (row 3),1,0x085416D4,0x5416d4,4,123,Fiend Helm
+23,333,Bone+Bone+Bone,0x085416A0,tier 2 (row 3),2,0x085416D8,0x5416d8,5,161,Fiend Gloves
+23,333,Bone+Bone+Bone,0x085416A0,tier 2 (row 3),3,0x085416DC,0x5416dc,5,169,Fiend Shield
+24,444,Scale+Scale+Scale,0x085416E0,"sum<100 (row0, no offset)",0,0x085416E0,0x5416e0,3,125,Scale Armor
+24,444,Scale+Scale+Scale,0x085416E0,"sum<100 (row0, no offset)",1,0x085416E4,0x5416e4,4,124,Scale Helm
+24,444,Scale+Scale+Scale,0x085416E0,"sum<100 (row0, no offset)",2,0x085416E8,0x5416e8,5,162,Scale Gloves
+24,444,Scale+Scale+Scale,0x085416E0,"sum<100 (row0, no offset)",3,0x085416EC,0x5416ec,5,170,Scale Shield
+24,444,Scale+Scale+Scale,0x085416E0,tier 0 (row 1),0,0x085416F0,0x5416f0,3,126,Lizard Armor
+24,444,Scale+Scale+Scale,0x085416E0,tier 0 (row 1),1,0x085416F4,0x5416f4,4,125,Lizard Helm
+24,444,Scale+Scale+Scale,0x085416E0,tier 0 (row 1),2,0x085416F8,0x5416f8,5,163,Lizard Gloves
+24,444,Scale+Scale+Scale,0x085416E0,tier 0 (row 1),3,0x085416FC,0x5416fc,5,171,Lizard Shield
+24,444,Scale+Scale+Scale,0x085416E0,tier 1 (row 2),0,0x08541700,0x541700,3,127,Crocodile Armor
+24,444,Scale+Scale+Scale,0x085416E0,tier 1 (row 2),1,0x08541704,0x541704,4,126,Crocodile Helm
+24,444,Scale+Scale+Scale,0x085416E0,tier 1 (row 2),2,0x08541708,0x541708,5,164,Crocodile Gloves
+24,444,Scale+Scale+Scale,0x085416E0,tier 1 (row 2),3,0x0854170C,0x54170c,5,172,Crocodile Shield
+24,444,Scale+Scale+Scale,0x085416E0,tier 2 (row 3),0,0x08541710,0x541710,3,128,Dragon Armor
+24,444,Scale+Scale+Scale,0x085416E0,tier 2 (row 3),1,0x08541714,0x541714,4,127,Dragon Helm
+24,444,Scale+Scale+Scale,0x085416E0,tier 2 (row 3),2,0x08541718,0x541718,5,165,Dragon Gloves
+24,444,Scale+Scale+Scale,0x085416E0,tier 2 (row 3),3,0x0854171C,0x54171c,5,173,Dragon Shield

@@ -3,8 +3,9 @@
 Every record is 6 language name slots (62 bytes each: JP, EN, then 4 empty EU slots)
 followed by a table-specific stat block.  Found via the lookup function at 0x08006Axx.
 
-Usage: python tools/ss2data.py <rom> <outdir>
+Usage: python tools/ss2data.py <rom> <outdir> [--solo]
 """
+import argparse
 import csv
 import os
 import struct
@@ -48,33 +49,58 @@ def decode_name(rom: bytes, off: int) -> str:
     return "".join(out)
 
 
-def records(rom: bytes, table: str):
+def records(rom: bytes, table: str, *, solo: bool = False):
     base, stride, count = TABLES[table]
+    if solo and table == "suffixes":
+        count = 88
     for i in range(count):
         off = base + i * stride
         name = decode_name(rom, off + EN_SLOT * NAME_SLOT)
         stats = rom[off + NAMES_LEN:off + stride]
         yield i, off, name, stats
+    if solo and table == "consumables":
+        # The full Solo build appends ten complete native trophy records.
+        for i in range(10):
+            off = 0x1000000 + i * stride
+            yield count + i, off, decode_name(rom, off + EN_SLOT * NAME_SLOT), rom[off + NAMES_LEN:off + stride]
 
 
 def main() -> None:
-    with open(sys.argv[1], "rb") as f:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("rom")
+    parser.add_argument("outdir")
+    parser.add_argument("--solo", action="store_true", help="include the full Solo build's extended item slots")
+    args = parser.parse_args()
+    with open(args.rom, "rb") as f:
         rom = f.read()
-    outdir = sys.argv[2]
+    if args.solo and (len(rom) < 0x1000000 + 10 * TABLES["consumables"][1]
+                      or decode_name(rom, 0x1000000 + NAME_SLOT) != "Gravewood Knot"):
+        parser.error("--solo requires a full Solo build with the extended trophy bank")
+    outdir = args.outdir
     os.makedirs(outdir, exist_ok=True)
-    for table in TABLES:
-        base, stride, count = TABLES[table]
+    for table, (base, stride, _) in TABLES.items():
         nstat = stride - NAMES_LEN
         path = os.path.join(outdir, f"{table}.csv")
         named = 0
+        written = 0
+        extended_sets = args.solo and table == "sets"
+        fields = ["id", "offset", "name"] + [f"b{j:02x}" for j in range(nstat)]
+        if extended_sets:
+            for slot in range(1, 4):
+                fields.extend([f"extra_type_{slot}", f"extra_amount_{slot}"])
         with open(path, "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f)
-            w.writerow(["id", "offset", "name"] + [f"b{j:02x}" for j in range(nstat)])
-            for i, off, name, stats in records(rom, table):
+            w.writerow(fields)
+            for i, off, name, stats in records(rom, table, solo=args.solo):
                 if name:
                     named += 1
-                w.writerow([i, f"{off:#x}", name] + list(stats))
-        print(f"{table:12s} base {base:#08x} stride {stride:#x} stat bytes {nstat:3d} slots {count:4d} named {named:4d} -> {path}")
+                row = [i, f"{off:#x}", name, *stats]
+                if extended_sets:
+                    # hack/sets.py stores a second modifier page in a spare language slot.
+                    row.extend(struct.unpack_from("<6h", rom, off + 0x100))
+                w.writerow(row)
+                written += 1
+        print(f"{table:12s} base {base:#08x} stride {stride:#x} stat bytes {nstat:3d} slots {written:4d} named {named:4d} -> {path}")
 
 
 if __name__ == "__main__":

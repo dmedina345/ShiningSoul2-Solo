@@ -25,6 +25,12 @@ python tools/gbadis.py build/my-miss-test.gba 0x22438 0x18
 
 In `readable_misses` the counter limit changes from 19 to 35. The routine starts counting at zero, giving the animation 36 frames. To try a different duration, edit the replacement halfword in that function, preserve its original-byte expectation, rebuild, and compare again. The builder also writes a BPS beside your ROM. [Patch registry](../hack/patches.py)
 
+## Browse the research
+
+The [data index](../references/usa-tables/) links the original item and monster tables, the matching Solo exports, native forge outputs, loot tiers and alternative ore edits. Use the [checked USA symbols](../references/usa-verified.sym) for established addresses. The [1,373 candidate symbols](../references/usa-candidates.sym) give leads for further disassembly.
+
+The technical reports include [EU routines and tables](research/decomp-mining.md), [item effect IDs](research/item-effects.md), [loot and forging](research/usa-loot-and-forge.md), [boss HP](research/usa-bossbar.md), [inventory and other quality-of-life research](research/usa-qol.md), [chests and respec](research/usa-solo-chests-and-respec.md), [stackable items](research/usa-stackables.md) and [warehouse save layout](research/usa-warehouse.md). They record findings at the time of investigation. Scratch paths in these historical reports refer to local research sessions. The data index gives reproducible commands for the published exports. Use the [release checks](checks/) for current behavior.
+
 ## Locate a game system
 
 | I want to change | Start here |

@@ -1,6 +1,8 @@
 # Rod spellbinding, kill EXP and Goblin Fort forging
 
-## Playing this build
+This report records the original November 27 playtest. For the current 10G price and controls, see the [November 29 binding check](2026-11-29-rod-binding.md).
+
+## Playing the November 27 build
 
 At the blacksmith, carry an identified rod from the bag onto the left tray. Put an identified spellbook your mage can use on the middle tray. Leave the right tray empty, highlight the rod with an empty cursor and press Select. Binding costs 100 gold from the bag. The rod keeps its ordinary tap attack. Hold and release attack to cast, using the book's normal charge tiers and SP cost. To switch spells, repeat with a different book. The old book returns to the middle tray with its upgrades. Select on the rod with the middle tray empty to recover the book and restore the standard rod charge, also for 100 gold.
 

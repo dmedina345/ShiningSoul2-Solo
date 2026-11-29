@@ -4,6 +4,7 @@ Check the release fingerprints against the [patch notes](../../CHANGELOG.md). Th
 
 | Feature | What the checks establish |
 | --- | --- |
+| Solo playtest 3 | Reproduced the old failure on the book tray. Bound, swapped, recovered and cast with the new build. Rechecked all 33 boss crafts and both Advance rod upgrades. [Rod binding and forge checks](2026-11-29-rod-binding.md) |
 | Solo playtest 2 | Smith layout, two Advance rods through battery reload, pickups from all four Force chests, and native MISS duration. [Checks and observed rewards](2026-11-27-solo-update.md) |
 | Boss crafting | All 11 campaign bosses paid the right trophy in Normal and Advance. All 33 recipes produced their expected item through the smith UI. This measures reward delivery and crafting. [Campaign forge checks](2026-11-27-campaign-forge.md) |
 | Rod binding | Three caster classes charged spells from rods. Binding, replacement and recovery handled gold and book upgrades, and a bound rod survived a native save and reload. [Spellbinding checks](2026-11-27-spellbinding-and-forging.md) |

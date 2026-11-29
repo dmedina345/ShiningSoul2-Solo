@@ -1,0 +1,723 @@
+monster_id,mode,monster,slot,item_type,item_id,item,threshold,chance_pct,one_in
+1,normal,Paste,0,8,0,Paste card,1023,1.5625,64
+1,normal,Paste,1,9,4,Scale,2047,1.5625,64
+2,normal,Green Paste,0,8,1,Green Paste card,1023,1.5625,64
+2,normal,Green Paste,1,9,4,Scale,2047,1.5625,64
+2,normal,Green Paste,2,1,0,Herb,10239,12.5,8
+3,normal,Bubble Paste,0,8,2,Bubble Paste card,1023,1.5625,64
+3,normal,Bubble Paste,1,9,4,Scale,2047,1.5625,64
+3,normal,Bubble Paste,2,7,30,Azuzra I,2303,0.3906,256
+4,normal,Fire Paste,0,8,3,Fire Paste card,1023,1.5625,64
+4,normal,Fire Paste,1,9,4,Scale,2047,1.5625,64
+5,normal,Lightning Paste,0,8,4,Lightning Paste card,1023,1.5625,64
+5,normal,Lightning Paste,1,9,4,Scale,2047,1.5625,64
+5,normal,Lightning Paste,2,7,15,Raijin I,2303,0.3906,256
+6,normal,Ice Paste,0,8,5,Ice Paste card,1023,1.5625,64
+6,normal,Ice Paste,1,9,4,Scale,2047,1.5625,64
+7,normal,Goblin,0,8,6,Goblin card,1023,1.5625,64
+7,normal,Goblin,1,2,56,Goblin Axe,2047,1.5625,64
+9,normal,Hobgoblin,0,8,7,Hobgoblin card,1023,1.5625,64
+9,normal,Hobgoblin,1,2,56,Goblin Axe,2047,1.5625,64
+11,normal,Goblin King,0,8,8,Goblin King card,1023,1.5625,64
+19,normal,Orc,0,8,9,Orc card,1023,1.5625,64
+19,normal,Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+19,normal,Orc,2,3,3,Leather Clothes,3583,3.125,32
+20,normal,Red Orc,0,8,10,Red Orc card,1023,1.5625,64
+20,normal,Red Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+21,normal,Orc Captain,0,8,11,Orc Captain card,1023,1.5625,64
+21,normal,Orc Captain,1,5,36,Ryujin's Bracer,1535,0.7812,128
+21,normal,Orc Captain,2,2,58,Stone Axe,2559,1.5625,64
+22,normal,Blue Orc,0,8,12,Blue Orc card,1023,1.5625,64
+22,normal,Blue Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+23,normal,Kobold,0,8,13,Kobold card,1023,1.5625,64
+23,normal,Kobold,1,5,38,Mercenary Gloves,1535,0.7812,128
+24,normal,Kobold Captain,0,8,14,Kobold Captain card,1023,1.5625,64
+24,normal,Kobold Captain,1,5,38,Mercenary Gloves,1535,0.7812,128
+25,normal,Kobold Lord,0,8,15,Kobold Lord card,1023,1.5625,64
+25,normal,Kobold Lord,1,5,38,Mercenary Gloves,1535,0.7812,128
+26,normal,Kobold Bomber,0,8,16,Kobold Bomber card,1023,1.5625,64
+26,normal,Kobold Bomber,1,5,38,Mercenary Gloves,1535,0.7812,128
+27,normal,Giant Bat,0,8,17,Giant Bat card,1023,1.5625,64
+27,normal,Giant Bat,1,6,62,Bat Ring,1535,0.7812,128
+28,normal,Sea Bat,0,8,18,Sea Bat card,1023,1.5625,64
+28,normal,Sea Bat,1,6,62,Bat Ring,1535,0.7812,128
+29,normal,Thunder Bat,0,8,19,Thunder Bat card,1023,1.5625,64
+29,normal,Thunder Bat,1,6,62,Bat Ring,1535,0.7812,128
+29,normal,Thunder Bat,2,7,15,Raijin I,1791,0.3906,256
+30,normal,Vampire Bat,0,8,20,Vampire Bat card,1023,1.5625,64
+30,normal,Vampire Bat,1,6,62,Bat Ring,1535,0.7812,128
+31,normal,Cave Bat,0,8,21,Cave Bat card,1023,1.5625,64
+31,normal,Cave Bat,1,6,62,Bat Ring,1535,0.7812,128
+32,normal,Skeleton,0,8,22,Skeleton card,1023,1.5625,64
+32,normal,Skeleton,1,9,3,Bone,2047,1.5625,64
+32,normal,Skeleton,2,2,21,Skeletal Sword,3071,1.5625,64
+33,normal,Skeleton,0,8,22,Skeleton card,1023,1.5625,64
+33,normal,Skeleton,1,9,3,Bone,2047,1.5625,64
+33,normal,Skeleton,2,2,22,Cold Sword,18431,25.0,4
+34,normal,Skeleton Mage,0,8,23,Skeleton Mage card,1023,1.5625,64
+34,normal,Skeleton Mage,1,9,3,Bone,2047,1.5625,64
+35,normal,Dark Skeleton,0,8,24,Dark Skeleton card,1023,1.5625,64
+35,normal,Dark Skeleton,1,9,3,Bone,2047,1.5625,64
+35,normal,Dark Skeleton,2,7,25,Oblivion I,2303,0.3906,256
+36,normal,Mummy,0,8,25,Mummy card,1023,1.5625,64
+36,normal,Mummy,1,3,142,Mummy Armor,2047,1.5625,64
+36,normal,Mummy,2,5,39,Darkness Gloves,2559,0.7812,128
+37,normal,Poison Mummy,0,8,26,Poison Mummy card,1023,1.5625,64
+37,normal,Poison Mummy,1,3,142,Mummy Armor,2047,1.5625,64
+37,normal,Poison Mummy,2,5,39,Darkness Gloves,2559,0.7812,128
+38,normal,Living Dead,0,8,27,Living Dead card,1023,1.5625,64
+38,normal,Living Dead,1,3,142,Mummy Armor,2047,1.5625,64
+38,normal,Living Dead,2,5,39,Darkness Gloves,2559,0.7812,128
+39,normal,Skeleton Archer,0,8,28,Skeleton Archer card,1023,1.5625,64
+39,normal,Skeleton Archer,1,2,123,Bone Shot,2047,1.5625,64
+39,normal,Skeleton Archer,2,5,35,Robin's Bracers,2559,0.7812,128
+40,normal,Ice Shooter,0,8,29,Ice Shooter card,1023,1.5625,64
+40,normal,Ice Shooter,1,9,3,Bone,2047,1.5625,64
+40,normal,Ice Shooter,2,5,35,Robin's Bracers,2559,0.7812,128
+41,normal,Evil Sniper,0,8,30,Evil Sniper card,1023,1.5625,64
+41,normal,Evil Sniper,1,9,3,Bone,2047,1.5625,64
+41,normal,Evil Sniper,2,5,35,Robin's Bracers,2559,0.7812,128
+42,normal,Dark Mage,0,8,31,Dark Mage card,1023,1.5625,64
+42,normal,Dark Mage,1,5,34,Witch's Gloves,1535,0.7812,128
+43,normal,Arch Mage,0,8,32,Arch Mage card,1023,1.5625,64
+43,normal,Arch Mage,1,5,34,Witch's Gloves,1535,0.7812,128
+44,normal,Demon Master,0,8,33,Demon Master card,1023,1.5625,64
+44,normal,Demon Master,1,5,34,Witch's Gloves,1535,0.7812,128
+44,normal,Demon Master,2,3,144,Royal Gown,2559,1.5625,64
+45,normal,Evil Druid,0,8,34,Evil Druid card,1023,1.5625,64
+45,normal,Evil Druid,1,5,34,Witch's Gloves,1535,0.7812,128
+46,normal,Gizmo,0,8,35,Gizmo card,1023,1.5625,64
+46,normal,Gizmo,1,6,64,Cloud Ring,1535,0.7812,128
+47,normal,Dark Smoke,0,8,36,Dark Smoke card,1023,1.5625,64
+47,normal,Dark Smoke,1,6,64,Cloud Ring,1535,0.7812,128
+48,normal,Evil Cloud,0,8,37,Evil Cloud card,1023,1.5625,64
+48,normal,Evil Cloud,1,6,64,Cloud Ring,1535,0.7812,128
+49,normal,Mist Demon,0,8,38,Mist Demon card,1023,1.5625,64
+49,normal,Mist Demon,1,6,64,Cloud Ring,1535,0.7812,128
+49,normal,Mist Demon,2,7,16,Raijin II,1791,0.3906,256
+50,normal,Volcanic Ash,0,8,39,Volcanic Ash card,1023,1.5625,64
+50,normal,Volcanic Ash,1,6,64,Cloud Ring,1535,0.7812,128
+51,normal,Giant Rat,0,8,40,Giant Rat card,1023,1.5625,64
+51,normal,Giant Rat,1,4,131,Rat Mask,2047,1.5625,64
+51,normal,Giant Rat,2,5,40,Fuuma's Bracer,2559,0.7812,128
+52,normal,Gray Rat,0,8,41,Gray Rat card,1023,1.5625,64
+52,normal,Gray Rat,1,4,131,Rat Mask,2047,1.5625,64
+52,normal,Gray Rat,2,5,40,Fuuma's Bracer,2559,0.7812,128
+53,normal,Vermin,0,8,42,Vermin card,1023,1.5625,64
+53,normal,Vermin,1,4,131,Rat Mask,2047,1.5625,64
+53,normal,Vermin,2,5,40,Fuuma's Bracer,2559,0.7812,128
+54,normal,Spider,0,8,43,Spider card,1023,1.5625,64
+55,normal,Giant Tick,0,8,44,Giant Tick card,1023,1.5625,64
+56,normal,Ice Spider,0,8,45,Ice Spider card,1023,1.5625,64
+57,normal,Tarantula,0,8,46,Tarantula card,1023,1.5625,64
+57,normal,Tarantula,1,7,31,Azuzra II,1279,0.3906,256
+58,normal,Fairy,0,8,47,Fairy card,1023,1.5625,64
+58,normal,Fairy,1,6,58,Fairy Ring,1535,0.7812,128
+58,normal,Fairy,2,7,20,Arbiter I,1791,0.3906,256
+59,normal,Noble Fairy,0,8,48,Noble Fairy card,1023,1.5625,64
+59,normal,Noble Fairy,1,6,58,Fairy Ring,1535,0.7812,128
+60,normal,Chaos Fairy,0,8,49,Chaos Fairy card,1023,1.5625,64
+60,normal,Chaos Fairy,1,6,58,Fairy Ring,1535,0.7812,128
+60,normal,Chaos Fairy,2,6,12,Chaos Ring,2047,0.7812,128
+61,normal,Unicorn,0,8,50,Unicorn card,1023,1.5625,64
+61,normal,Unicorn,1,6,60,Unicorn Ring,1535,0.7812,128
+61,normal,Unicorn,2,5,37,Holy Mittens,2047,0.7812,128
+62,normal,Fire Mare,0,8,51,Fire Mare card,1023,1.5625,64
+62,normal,Fire Mare,1,6,60,Unicorn Ring,1535,0.7812,128
+62,normal,Fire Mare,2,5,37,Holy Mittens,2047,0.7812,128
+63,normal,Unicorn Elder,0,8,52,Unicorn Elder card,1023,1.5625,64
+63,normal,Unicorn Elder,1,6,60,Unicorn Ring,1535,0.7812,128
+63,normal,Unicorn Elder,2,5,37,Holy Mittens,2047,0.7812,128
+64,normal,Doll,0,8,53,Doll card,1023,1.5625,64
+64,normal,Doll,1,6,76,Speed Ring,1535,0.7812,128
+64,normal,Doll,2,4,140,Holy Hood,2047,0.7812,128
+65,normal,Puppet,0,8,54,Puppet card,1023,1.5625,64
+65,normal,Puppet,1,6,76,Speed Ring,1535,0.7812,128
+65,normal,Puppet,2,4,140,Holy Hood,2047,0.7812,128
+66,normal,Dark Puppet,0,8,55,Dark Puppet card,1023,1.5625,64
+66,normal,Dark Puppet,1,6,76,Speed Ring,1535,0.7812,128
+66,normal,Dark Puppet,2,4,140,Holy Hood,2047,0.7812,128
+67,normal,Hobbit,0,8,56,Hobbit card,1023,1.5625,64
+67,normal,Hobbit,1,5,182,Knight Shield,1535,0.7812,128
+67,normal,Hobbit,2,4,132,Thorn Helm,2559,1.5625,64
+68,normal,Hobbit Soldier,0,8,57,Hobbit Soldier card,1023,1.5625,64
+68,normal,Hobbit Soldier,1,5,182,Knight Shield,1535,0.7812,128
+68,normal,Hobbit Soldier,2,4,132,Thorn Helm,2559,1.5625,64
+69,normal,Hobbit Leader,0,8,58,Hobbit Leader card,1023,1.5625,64
+69,normal,Hobbit Leader,1,5,182,Knight Shield,1535,0.7812,128
+69,normal,Hobbit Leader,2,4,132,Thorn Helm,2559,1.5625,64
+70,normal,Hobbit Marksman,0,8,59,Hobbit Marksman card,1023,1.5625,64
+70,normal,Hobbit Marksman,1,4,138,Robin's Beret,1535,0.7812,128
+70,normal,Hobbit Marksman,2,4,133,Hobbit Cap,2559,1.5625,64
+71,normal,Hobbit Sniper,0,8,60,Hobbit Sniper card,1023,1.5625,64
+71,normal,Hobbit Sniper,1,4,138,Robin's Beret,1535,0.7812,128
+71,normal,Hobbit Sniper,2,4,133,Hobbit Cap,2559,1.5625,64
+72,normal,Hobbit Ace,0,8,61,Hobbit Ace card,1023,1.5625,64
+72,normal,Hobbit Ace,1,4,138,Robin's Beret,1535,0.7812,128
+72,normal,Hobbit Ace,2,4,133,Hobbit Cap,2559,1.5625,64
+73,normal,Ghost,0,8,62,Ghost card,1023,1.5625,64
+73,normal,Ghost,1,3,143,Ghost Robe,2047,1.5625,64
+73,normal,Ghost,2,4,142,Darkness Hood,2559,0.7812,128
+74,normal,Phantom,0,8,63,Phantom card,1023,1.5625,64
+74,normal,Phantom,1,3,143,Ghost Robe,2047,1.5625,64
+74,normal,Phantom,2,4,142,Darkness Hood,2559,0.7812,128
+75,normal,Wraith,0,8,64,Wraith card,1023,1.5625,64
+75,normal,Wraith,1,3,143,Ghost Robe,2047,1.5625,64
+75,normal,Wraith,2,4,142,Darkness Hood,2559,0.7812,128
+76,normal,Viking,0,8,65,Viking card,1023,1.5625,64
+76,normal,Viking,1,5,178,Viking Shield,2047,1.5625,64
+77,normal,Viking Lord,0,8,66,Viking Lord card,1023,1.5625,64
+77,normal,Viking Lord,1,5,178,Viking Shield,2047,1.5625,64
+78,normal,Viking Leader,0,8,67,Viking Leader card,1023,1.5625,64
+78,normal,Viking Leader,1,5,178,Viking Shield,2047,1.5625,64
+79,normal,Watcher,0,8,68,Watcher card,1023,1.5625,64
+79,normal,Watcher,1,6,70,Eyeball Ring,1535,0.7812,128
+79,normal,Watcher,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+80,normal,Bloodshot Eye,0,8,69,Bloodshot Eye card,1023,1.5625,64
+80,normal,Bloodshot Eye,1,6,70,Eyeball Ring,1535,0.7812,128
+80,normal,Bloodshot Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+81,normal,Forest Eye,0,8,70,Forest Eye card,1023,1.5625,64
+81,normal,Forest Eye,1,6,70,Eyeball Ring,1535,0.7812,128
+81,normal,Forest Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+82,normal,Evil Eye,0,8,71,Evil Eye card,1023,1.5625,64
+82,normal,Evil Eye,1,6,70,Eyeball Ring,1535,0.7812,128
+82,normal,Evil Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+83,normal,Death Archer,0,8,72,Death Archer card,1023,1.5625,64
+84,normal,Dark Sniper,0,8,73,Dark Sniper card,1023,1.5625,64
+85,normal,Bow Master,0,8,74,Bow Master card,1023,1.5625,64
+85,normal,Bow Master,1,2,125,Robin's Bow,1535,0.7812,128
+85,normal,Bow Master,2,3,150,Robin's Vest,2047,0.7812,128
+86,normal,Chaos Archer,0,8,75,Chaos Archer card,1023,1.5625,64
+86,normal,Chaos Archer,1,2,125,Robin's Bow,1535,0.7812,128
+86,normal,Chaos Archer,2,3,150,Robin's Vest,2047,0.7812,128
+87,normal,Worm,0,8,76,Worm card,1023,1.5625,64
+87,normal,Worm,1,9,4,Scale,2047,1.5625,64
+87,normal,Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+88,normal,Evil Worm,0,8,77,Evil Worm card,1023,1.5625,64
+88,normal,Evil Worm,1,9,4,Scale,2047,1.5625,64
+88,normal,Evil Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+89,normal,Purple Worm,0,8,78,Purple Worm card,1023,1.5625,64
+89,normal,Purple Worm,1,9,4,Scale,2047,1.5625,64
+89,normal,Purple Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+90,normal,Lava Worm,0,8,79,Lava Worm card,1023,1.5625,64
+90,normal,Lava Worm,1,9,4,Scale,2047,1.5625,64
+90,normal,Lava Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+91,normal,Scorpion,0,8,80,Scorpion card,1023,1.5625,64
+91,normal,Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+91,normal,Scorpion,2,2,256,Sphinx Claw,2559,1.5625,64
+92,normal,King Scorpion,0,8,81,King Scorpion card,1023,1.5625,64
+92,normal,King Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+92,normal,King Scorpion,2,2,256,Sphinx Claw,2559,1.5625,64
+93,normal,Death Scorpion,0,8,82,Death Scorpion card,1023,1.5625,64
+93,normal,Death Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+93,normal,Death Scorpion,2,2,256,Sphinx Claw,2559,1.5625,64
+94,normal,Harpy,0,8,83,Harpy card,1023,1.5625,64
+94,normal,Harpy,1,3,155,Fuuma's Attire,1535,0.7812,128
+94,normal,Harpy,2,4,135,Anubis' Mask,2559,1.5625,64
+95,normal,Harpy Queen,0,8,84,Harpy Queen card,1023,1.5625,64
+95,normal,Harpy Queen,1,3,155,Fuuma's Attire,1535,0.7812,128
+95,normal,Harpy Queen,2,4,135,Anubis' Mask,2559,1.5625,64
+96,normal,Poison Harpy,0,8,85,Poison Harpy card,1023,1.5625,64
+96,normal,Poison Harpy,1,3,155,Fuuma's Attire,1535,0.7812,128
+96,normal,Poison Harpy,2,4,135,Anubis' Mask,2559,1.5625,64
+97,normal,Toadstool,0,8,86,Toadstool card,1023,1.5625,64
+97,normal,Toadstool,1,1,17,Toadstool,3071,3.125,32
+97,normal,Toadstool,2,1,18,Red Mushroom,3583,0.7812,128
+98,normal,Matango,0,8,87,Matango card,1023,1.5625,64
+98,normal,Matango,1,1,16,Mushroom,3071,3.125,32
+98,normal,Matango,2,1,21,Matsutake,3327,0.3906,256
+99,normal,Myconid,0,8,88,Myconid card,1023,1.5625,64
+99,normal,Myconid,1,1,17,Toadstool,3071,3.125,32
+99,normal,Myconid,2,1,18,Red Mushroom,3583,0.7812,128
+100,normal,Yeti,0,8,89,Yeti card,1023,1.5625,64
+100,normal,Yeti,1,2,157,Holy Flail,1535,0.7812,128
+100,normal,Yeti,2,7,10,Proserpina I,1791,0.3906,256
+101,normal,Bigfoot,0,8,90,Bigfoot card,1023,1.5625,64
+101,normal,Bigfoot,1,2,157,Holy Flail,1535,0.7812,128
+102,normal,Mad Ape,0,8,91,Mad Ape card,1023,1.5625,64
+102,normal,Mad Ape,1,2,157,Holy Flail,1535,0.7812,128
+103,normal,Minotaur,0,8,92,Minotaur card,1023,1.5625,64
+103,normal,Minotaur,1,3,148,Knight Plate,1535,0.7812,128
+103,normal,Minotaur,2,3,151,Ryujin's Armor,2047,0.7812,128
+104,normal,Death Minotaur,0,8,93,Death Minotaur card,1023,1.5625,64
+104,normal,Death Minotaur,1,3,148,Knight Plate,1535,0.7812,128
+104,normal,Death Minotaur,2,3,151,Ryujin's Armor,2047,0.7812,128
+105,normal,Dark Minotaur,0,8,94,Dark Minotaur card,1023,1.5625,64
+105,normal,Dark Minotaur,1,3,148,Knight Plate,1535,0.7812,128
+105,normal,Dark Minotaur,2,3,151,Ryujin's Armor,2047,0.7812,128
+106,normal,Wisp,0,8,95,Wisp card,1023,1.5625,64
+106,normal,Wisp,1,2,189,Witch's Rod,1535,0.7812,128
+106,normal,Wisp,2,3,149,Witch's Robe,2047,0.7812,128
+107,normal,Snow Elemental,0,8,96,Snow Elemental card,1023,1.5625,64
+107,normal,Snow Elemental,1,2,189,Witch's Rod,1535,0.7812,128
+107,normal,Snow Elemental,2,3,149,Witch's Robe,2047,0.7812,128
+108,normal,Wicked Flame,0,8,97,Wicked Flame card,1023,1.5625,64
+108,normal,Wicked Flame,1,2,189,Witch's Rod,1535,0.7812,128
+108,normal,Wicked Flame,2,3,149,Witch's Robe,2047,0.7812,128
+109,normal,Dark Spirit,0,8,98,Dark Spirit card,1023,1.5625,64
+109,normal,Dark Spirit,1,2,189,Witch's Rod,1535,0.7812,128
+109,normal,Dark Spirit,2,3,149,Witch's Robe,2047,0.7812,128
+110,normal,Rune Knight,0,8,99,Rune Knight card,1023,1.5625,64
+110,normal,Rune Knight,1,2,23,Knight's Sword,1535,0.7812,128
+110,normal,Rune Knight,2,4,136,Knight Helm,2047,0.7812,128
+111,normal,Silver Knight,0,8,100,Silver Knight card,1023,1.5625,64
+111,normal,Silver Knight,1,2,23,Knight's Sword,1535,0.7812,128
+111,normal,Silver Knight,2,4,136,Knight Helm,2047,0.7812,128
+112,normal,Dark Knight,0,8,101,Dark Knight card,1023,1.5625,64
+112,normal,Dark Knight,1,2,23,Knight's Sword,1535,0.7812,128
+112,normal,Dark Knight,2,4,136,Knight Helm,2047,0.7812,128
+113,normal,Gargoyle,0,8,102,Gargoyle card,1023,1.5625,64
+113,normal,Gargoyle,1,1,33,Tower Key,2047,1.5625,64
+113,normal,Gargoyle,2,2,59,Ryujin's Axe,2559,0.7812,128
+114,normal,Ice Gargoyle,0,8,103,Ice Gargoyle card,1023,1.5625,64
+114,normal,Ice Gargoyle,1,6,7,Evil Ring,1535,0.7812,128
+114,normal,Ice Gargoyle,2,2,59,Ryujin's Axe,2047,0.7812,128
+115,normal,Belial,0,8,104,Belial card,1023,1.5625,64
+115,normal,Belial,1,6,7,Evil Ring,1535,0.7812,128
+115,normal,Belial,2,2,59,Ryujin's Axe,2047,0.7812,128
+116,normal,Colossus,0,8,105,Colossus card,1023,1.5625,64
+116,normal,Colossus,1,6,72,Ancient Ring,1535,0.7812,128
+116,normal,Colossus,2,3,152,Holy Garb,2047,0.7812,128
+117,normal,Colossus II,0,8,106,Colossus II card,1023,1.5625,64
+117,normal,Colossus II,1,6,72,Ancient Ring,1535,0.7812,128
+117,normal,Colossus II,2,3,152,Holy Garb,2047,0.7812,128
+118,normal,Colossus III,0,8,107,Colossus III card,1023,1.5625,64
+118,normal,Colossus III,1,6,72,Ancient Ring,1535,0.7812,128
+118,normal,Colossus III,2,3,152,Holy Garb,2047,0.7812,128
+119,normal,Lesser Demon,0,8,108,Lesser Demon card,1023,1.5625,64
+119,normal,Lesser Demon,1,1,33,Tower Key,2047,1.5625,64
+119,normal,Lesser Demon,2,2,190,Darkness Rod,2559,0.7812,128
+120,normal,Demon,0,8,109,Demon card,1023,1.5625,64
+120,normal,Demon,1,6,68,Demon Ring,1535,0.7812,128
+120,normal,Demon,2,2,190,Darkness Rod,2047,0.7812,128
+121,normal,Arch Demon,0,8,110,Arch Demon card,1023,1.5625,64
+121,normal,Arch Demon,1,6,68,Demon Ring,1535,0.7812,128
+121,normal,Arch Demon,2,7,17,Raijin III,1791,0.3906,256
+122,normal,Cerberus,0,8,111,Cerberus card,1023,1.5625,64
+122,normal,Cerberus,1,3,153,Mercenary Garb,1535,0.7812,128
+123,normal,Hell Hound,0,8,112,Hell Hound card,1023,1.5625,64
+123,normal,Hell Hound,1,3,153,Mercenary Garb,1535,0.7812,128
+124,normal,Poison Hound,0,8,113,Poison Hound card,1023,1.5625,64
+124,normal,Poison Hound,1,3,153,Mercenary Garb,1535,0.7812,128
+124,normal,Poison Hound,2,7,32,Azuzra III,1791,0.3906,256
+125,normal,Golem,0,8,114,Golem card,1023,1.5625,64
+125,normal,Golem,1,7,0,Golem I,1279,0.3906,256
+125,normal,Golem,2,4,139,Ryujin's Helm,1791,0.7812,128
+126,normal,Ice Golem,0,8,115,Ice Golem card,1023,1.5625,64
+126,normal,Ice Golem,1,7,1,Golem II,1279,0.3906,256
+126,normal,Ice Golem,2,4,139,Ryujin's Helm,1791,0.7812,128
+127,normal,Mudman,0,8,116,Mudman card,1023,1.5625,64
+127,normal,Mudman,1,7,2,Golem III,1279,0.3906,256
+127,normal,Mudman,2,4,139,Ryujin's Helm,1791,0.7812,128
+128,normal,Snow Lizard,0,8,117,Snow Lizard card,1023,1.5625,64
+128,normal,Snow Lizard,1,9,4,Scale,2047,1.5625,64
+128,normal,Snow Lizard,2,7,11,Proserpina II,2303,0.3906,256
+129,normal,Salamander,0,8,118,Salamander card,1023,1.5625,64
+129,normal,Salamander,1,9,4,Scale,2047,1.5625,64
+129,normal,Salamander,2,7,6,Atom Dragon II,2303,0.3906,256
+130,normal,Vampire Lizard,0,8,119,Vampire Lizard card,1023,1.5625,64
+130,normal,Vampire Lizard,1,9,4,Scale,2047,1.5625,64
+131,normal,Dragon,0,8,120,Dragon card,1023,1.5625,64
+131,normal,Dragon,1,9,4,Scale,2047,1.5625,64
+131,normal,Dragon,2,6,74,Dragon's Charm,2559,0.7812,128
+132,normal,White Dragon,0,8,121,White Dragon card,1023,1.5625,64
+132,normal,White Dragon,1,9,4,Scale,2047,1.5625,64
+132,normal,White Dragon,2,6,74,Dragon's Charm,2559,0.7812,128
+133,normal,Soul Dragon,0,8,122,Soul Dragon card,1023,1.5625,64
+133,normal,Soul Dragon,1,9,4,Scale,2047,1.5625,64
+133,normal,Soul Dragon,2,7,7,Atom Dragon III,2303,0.3906,256
+134,normal,Angel,0,8,123,Angel card,1023,1.5625,64
+134,normal,Angel,1,6,66,Angel Earrings,1535,0.7812,128
+134,normal,Angel,2,4,137,Witch's Hat,2047,0.7812,128
+135,normal,Seraph,0,8,124,Seraph card,1023,1.5625,64
+135,normal,Seraph,1,6,66,Angel Earrings,1535,0.7812,128
+135,normal,Seraph,2,4,137,Witch's Hat,2047,0.7812,128
+136,normal,Archangel,0,8,125,Archangel card,1023,1.5625,64
+136,normal,Archangel,1,6,66,Angel Earrings,1535,0.7812,128
+136,normal,Archangel,2,4,137,Witch's Hat,2047,0.7812,128
+137,normal,Vampire,0,8,126,Vampire card,1023,1.5625,64
+137,normal,Vampire,1,7,26,Oblivion II,1279,0.3906,256
+137,normal,Vampire,2,3,154,Darkness Robe,1791,0.7812,128
+138,normal,Blood Fiend,0,8,127,Blood Fiend card,1023,1.5625,64
+138,normal,Blood Fiend,1,7,26,Oblivion II,1279,0.3906,256
+138,normal,Blood Fiend,2,3,154,Darkness Robe,1791,0.7812,128
+139,normal,Vampire Lord,0,8,128,Vampire Lord card,1023,1.5625,64
+139,normal,Vampire Lord,1,7,26,Oblivion II,1279,0.3906,256
+139,normal,Vampire Lord,2,3,154,Darkness Robe,1791,0.7812,128
+140,normal,Reaper,0,8,129,Reaper card,1023,1.5625,64
+140,normal,Reaper,1,1,49,Labyrinth Map,2047,1.5625,64
+140,normal,Reaper,2,9,3,Bone,3071,1.5625,64
+141,normal,Specter,0,8,130,Specter card,1023,1.5625,64
+141,normal,Specter,1,1,49,Labyrinth Map,2047,1.5625,64
+141,normal,Specter,2,9,3,Bone,3071,1.5625,64
+142,normal,Envoy of Death,0,8,131,Envoy of Death card,1023,1.5625,64
+142,normal,Envoy of Death,1,1,49,Labyrinth Map,2047,1.5625,64
+142,normal,Envoy of Death,2,9,3,Bone,3071,1.5625,64
+143,normal,Holy Giant,0,8,132,Holy Giant card,1023,1.5625,64
+143,normal,Holy Giant,1,7,21,Arbiter II,1279,0.3906,256
+144,normal,Blue Giant,0,8,133,Blue Giant card,1023,1.5625,64
+144,normal,Blue Giant,1,7,21,Arbiter II,1279,0.3906,256
+145,normal,Titan,0,8,134,Titan card,1023,1.5625,64
+145,normal,Titan,1,7,22,Arbiter III,1279,0.3906,256
+146,normal,Flaming Eye,0,8,135,Flaming Eye card,1023,1.5625,64
+146,normal,Flaming Eye,1,6,72,Ancient Ring,1535,0.7812,128
+146,normal,Flaming Eye,2,2,222,Shuriken,2047,0.7812,128
+147,normal,Frigid Eye,0,8,136,Frigid Eye card,1023,1.5625,64
+147,normal,Frigid Eye,1,6,72,Ancient Ring,1535,0.7812,128
+147,normal,Frigid Eye,2,2,222,Shuriken,2047,0.7812,128
+148,normal,Dark Eye,0,8,137,Dark Eye card,1023,1.5625,64
+148,normal,Dark Eye,1,6,72,Ancient Ring,1535,0.7812,128
+148,normal,Dark Eye,2,2,222,Shuriken,2047,0.7812,128
+149,normal,Sunmoon,0,8,138,Sunmoon card,1023,1.5625,64
+149,normal,Sunmoon,1,3,146,Elemental Robe,2047,1.5625,64
+150,normal,Kitten Champ,0,8,139,Kitten Champ card,1023,1.5625,64
+151,normal,Muga,0,8,140,Muga card,1023,1.5625,64
+152,normal,Captain Gully,0,8,141,Captain Gully card,1023,1.5625,64
+154,normal,Giant,0,8,142,Giant card,1023,1.5625,64
+156,normal,Haunted Armor,0,8,143,Haunted Armor card,1023,1.5625,64
+170,normal,Yeti King,0,8,144,Yeti King card,1023,1.5625,64
+198,advance,Paste,0,8,0,Paste card,1023,1.5625,64
+198,advance,Paste,1,9,4,Scale,2047,1.5625,64
+198,advance,Paste,2,2,20,Paste's Sword,3071,1.5625,64
+199,advance,Green Paste,0,8,1,Green Paste card,1023,1.5625,64
+199,advance,Green Paste,1,9,4,Scale,2047,1.5625,64
+199,advance,Green Paste,2,1,0,Herb,10239,12.5,8
+200,advance,Bubble Paste,0,8,2,Bubble Paste card,1023,1.5625,64
+200,advance,Bubble Paste,1,9,4,Scale,2047,1.5625,64
+200,advance,Bubble Paste,2,7,31,Azuzra II,2303,0.3906,256
+201,advance,Fire Paste,0,8,3,Fire Paste card,1023,1.5625,64
+201,advance,Fire Paste,1,9,4,Scale,2047,1.5625,64
+202,advance,Lightning Paste,0,8,4,Lightning Paste card,1023,1.5625,64
+202,advance,Lightning Paste,1,9,4,Scale,2047,1.5625,64
+202,advance,Lightning Paste,2,7,16,Raijin II,2303,0.3906,256
+203,advance,Ice Paste,0,8,5,Ice Paste card,1023,1.5625,64
+203,advance,Ice Paste,1,9,4,Scale,2047,1.5625,64
+204,advance,Goblin,0,8,6,Goblin card,1023,1.5625,64
+206,advance,Hobgoblin,0,8,6,Goblin card,1023,1.5625,64
+208,advance,Goblin King,0,8,8,Goblin King card,1023,1.5625,64
+216,advance,Orc,0,8,9,Orc card,1023,1.5625,64
+216,advance,Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+217,advance,Red Orc,0,8,10,Red Orc card,1023,1.5625,64
+217,advance,Red Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+218,advance,Orc Captain,0,8,11,Orc Captain card,1023,1.5625,64
+218,advance,Orc Captain,1,5,36,Ryujin's Bracer,1535,0.7812,128
+219,advance,Blue Orc,0,8,12,Blue Orc card,1023,1.5625,64
+219,advance,Blue Orc,1,5,36,Ryujin's Bracer,1535,0.7812,128
+220,advance,Kobold,0,8,13,Kobold card,1023,1.5625,64
+220,advance,Kobold,1,5,38,Mercenary Gloves,1535,0.7812,128
+221,advance,Kobold Captain,0,8,14,Kobold Captain card,1023,1.5625,64
+221,advance,Kobold Captain,1,5,38,Mercenary Gloves,1535,0.7812,128
+222,advance,Kobold Lord,0,8,15,Kobold Lord card,1023,1.5625,64
+222,advance,Kobold Lord,1,5,38,Mercenary Gloves,1535,0.7812,128
+223,advance,Kobold Bomber,0,8,16,Kobold Bomber card,1023,1.5625,64
+223,advance,Kobold Bomber,1,5,38,Mercenary Gloves,1535,0.7812,128
+224,advance,Giant Bat,0,8,17,Giant Bat card,1023,1.5625,64
+224,advance,Giant Bat,1,6,63,Bat Wing,1535,0.7812,128
+225,advance,Sea Bat,0,8,18,Sea Bat card,1023,1.5625,64
+225,advance,Sea Bat,1,6,63,Bat Wing,1535,0.7812,128
+226,advance,Thunder Bat,0,8,19,Thunder Bat card,1023,1.5625,64
+226,advance,Thunder Bat,1,6,63,Bat Wing,1535,0.7812,128
+226,advance,Thunder Bat,2,7,16,Raijin II,1791,0.3906,256
+227,advance,Vampire Bat,0,8,20,Vampire Bat card,1023,1.5625,64
+227,advance,Vampire Bat,1,6,63,Bat Wing,1535,0.7812,128
+228,advance,Cave Bat,0,8,21,Cave Bat card,1023,1.5625,64
+228,advance,Cave Bat,1,6,63,Bat Wing,1535,0.7812,128
+229,advance,Skeleton,0,8,22,Skeleton card,1023,1.5625,64
+229,advance,Skeleton,1,9,3,Bone,2047,1.5625,64
+230,advance,Skeleton,0,8,22,Skeleton card,1023,1.5625,64
+230,advance,Skeleton,1,9,3,Bone,2047,1.5625,64
+231,advance,Skeleton Mage,0,8,23,Skeleton Mage card,1023,1.5625,64
+231,advance,Skeleton Mage,1,9,3,Bone,2047,1.5625,64
+232,advance,Dark Skeleton,0,8,24,Dark Skeleton card,1023,1.5625,64
+232,advance,Dark Skeleton,1,9,3,Bone,2047,1.5625,64
+232,advance,Dark Skeleton,2,7,26,Oblivion II,2303,0.3906,256
+233,advance,Mummy,0,8,25,Mummy card,1023,1.5625,64
+233,advance,Mummy,1,5,39,Darkness Gloves,1535,0.7812,128
+234,advance,Poison Mummy,0,8,26,Poison Mummy card,1023,1.5625,64
+234,advance,Poison Mummy,1,5,39,Darkness Gloves,1535,0.7812,128
+235,advance,Living Dead,0,8,27,Living Dead card,1023,1.5625,64
+235,advance,Living Dead,1,5,39,Darkness Gloves,1535,0.7812,128
+236,advance,Skeleton Archer,0,8,28,Skeleton Archer card,1023,1.5625,64
+236,advance,Skeleton Archer,1,5,35,Robin's Bracers,1535,0.7812,128
+237,advance,Ice Shooter,0,8,29,Ice Shooter card,1023,1.5625,64
+237,advance,Ice Shooter,1,9,3,Bone,2047,1.5625,64
+237,advance,Ice Shooter,2,5,35,Robin's Bracers,2559,0.7812,128
+238,advance,Evil Sniper,0,8,30,Evil Sniper card,1023,1.5625,64
+238,advance,Evil Sniper,1,9,3,Bone,2047,1.5625,64
+238,advance,Evil Sniper,2,5,35,Robin's Bracers,2559,0.7812,128
+239,advance,Dark Mage,0,8,31,Dark Mage card,1023,1.5625,64
+239,advance,Dark Mage,1,5,34,Witch's Gloves,1535,0.7812,128
+240,advance,Arch Mage,0,8,32,Arch Mage card,1023,1.5625,64
+240,advance,Arch Mage,1,5,34,Witch's Gloves,1535,0.7812,128
+241,advance,Demon Master,0,8,33,Demon Master card,1023,1.5625,64
+241,advance,Demon Master,1,5,34,Witch's Gloves,1535,0.7812,128
+242,advance,Evil Druid,0,8,34,Evil Druid card,1023,1.5625,64
+242,advance,Evil Druid,1,5,34,Witch's Gloves,1535,0.7812,128
+243,advance,Gizmo,0,8,35,Gizmo card,1023,1.5625,64
+243,advance,Gizmo,1,6,65,Mist Ring,1535,0.7812,128
+244,advance,Dark Smoke,0,8,36,Dark Smoke card,1023,1.5625,64
+244,advance,Dark Smoke,1,6,65,Mist Ring,1535,0.7812,128
+245,advance,Evil Cloud,0,8,37,Evil Cloud card,1023,1.5625,64
+245,advance,Evil Cloud,1,6,65,Mist Ring,1535,0.7812,128
+246,advance,Mist Demon,0,8,38,Mist Demon card,1023,1.5625,64
+246,advance,Mist Demon,1,6,65,Mist Ring,1535,0.7812,128
+246,advance,Mist Demon,2,7,17,Raijin III,1791,0.3906,256
+247,advance,Volcanic Ash,0,8,39,Volcanic Ash card,1023,1.5625,64
+247,advance,Volcanic Ash,1,6,65,Mist Ring,1535,0.7812,128
+248,advance,Giant Rat,0,8,40,Giant Rat card,1023,1.5625,64
+248,advance,Giant Rat,1,5,40,Fuuma's Bracer,1535,0.7812,128
+249,advance,Gray Rat,0,8,41,Gray Rat card,1023,1.5625,64
+249,advance,Gray Rat,1,5,40,Fuuma's Bracer,1535,0.7812,128
+250,advance,Vermin,0,8,42,Vermin card,1023,1.5625,64
+250,advance,Vermin,1,5,40,Fuuma's Bracer,1535,0.7812,128
+251,advance,Spider,0,8,43,Spider card,1023,1.5625,64
+252,advance,Giant Tick,0,8,44,Giant Tick card,1023,1.5625,64
+253,advance,Ice Spider,0,8,45,Ice Spider card,1023,1.5625,64
+254,advance,Tarantula,0,8,46,Tarantula card,1023,1.5625,64
+254,advance,Tarantula,1,7,32,Azuzra III,1279,0.3906,256
+255,advance,Fairy,0,8,47,Fairy card,1023,1.5625,64
+255,advance,Fairy,1,6,59,Fairy Charm,1535,0.7812,128
+255,advance,Fairy,2,7,21,Arbiter II,1791,0.3906,256
+256,advance,Noble Fairy,0,8,48,Noble Fairy card,1023,1.5625,64
+256,advance,Noble Fairy,1,6,59,Fairy Charm,1535,0.7812,128
+257,advance,Chaos Fairy,0,8,49,Chaos Fairy card,1023,1.5625,64
+257,advance,Chaos Fairy,1,6,59,Fairy Charm,1535,0.7812,128
+257,advance,Chaos Fairy,2,6,12,Chaos Ring,2047,0.7812,128
+258,advance,Unicorn,0,8,50,Unicorn card,1023,1.5625,64
+258,advance,Unicorn,1,6,61,Unicorn's Horn,1535,0.7812,128
+258,advance,Unicorn,2,5,37,Holy Mittens,2047,0.7812,128
+259,advance,Fire Mare,0,8,51,Fire Mare card,1023,1.5625,64
+259,advance,Fire Mare,1,6,61,Unicorn's Horn,1535,0.7812,128
+259,advance,Fire Mare,2,5,37,Holy Mittens,2047,0.7812,128
+260,advance,Unicorn Elder,0,8,52,Unicorn Elder card,1023,1.5625,64
+260,advance,Unicorn Elder,1,6,61,Unicorn's Horn,1535,0.7812,128
+260,advance,Unicorn Elder,2,5,37,Holy Mittens,2047,0.7812,128
+261,advance,Doll,0,8,53,Doll card,1023,1.5625,64
+261,advance,Doll,1,6,77,Ring of Haste,1535,0.7812,128
+261,advance,Doll,2,4,140,Holy Hood,2047,0.7812,128
+262,advance,Puppet,0,8,54,Puppet card,1023,1.5625,64
+262,advance,Puppet,1,6,77,Ring of Haste,1535,0.7812,128
+262,advance,Puppet,2,4,140,Holy Hood,2047,0.7812,128
+263,advance,Dark Puppet,0,8,55,Dark Puppet card,1023,1.5625,64
+263,advance,Dark Puppet,1,6,77,Ring of Haste,1535,0.7812,128
+263,advance,Dark Puppet,2,4,140,Holy Hood,2047,0.7812,128
+264,advance,Hobbit,0,8,56,Hobbit card,1023,1.5625,64
+264,advance,Hobbit,1,5,182,Knight Shield,1535,0.7812,128
+265,advance,Hobbit Soldier,0,8,57,Hobbit Soldier card,1023,1.5625,64
+265,advance,Hobbit Soldier,1,5,182,Knight Shield,1535,0.7812,128
+266,advance,Hobbit Leader,0,8,58,Hobbit Leader card,1023,1.5625,64
+266,advance,Hobbit Leader,1,5,182,Knight Shield,1535,0.7812,128
+267,advance,Hobbit Marksman,0,8,59,Hobbit Marksman card,1023,1.5625,64
+267,advance,Hobbit Marksman,1,4,138,Robin's Beret,1535,0.7812,128
+268,advance,Hobbit Sniper,0,8,60,Hobbit Sniper card,1023,1.5625,64
+268,advance,Hobbit Sniper,1,4,138,Robin's Beret,1535,0.7812,128
+269,advance,Hobbit Ace,0,8,61,Hobbit Ace card,1023,1.5625,64
+269,advance,Hobbit Ace,1,4,138,Robin's Beret,1535,0.7812,128
+270,advance,Ghost,0,8,62,Ghost card,1023,1.5625,64
+270,advance,Ghost,1,4,142,Darkness Hood,1535,0.7812,128
+271,advance,Phantom,0,8,63,Phantom card,1023,1.5625,64
+271,advance,Phantom,1,4,142,Darkness Hood,1535,0.7812,128
+272,advance,Wraith,0,8,64,Wraith card,1023,1.5625,64
+272,advance,Wraith,1,4,142,Darkness Hood,1535,0.7812,128
+273,advance,Viking,0,8,65,Viking card,1023,1.5625,64
+274,advance,Viking Lord,0,8,66,Viking Lord card,1023,1.5625,64
+275,advance,Viking Leader,0,8,67,Viking Leader card,1023,1.5625,64
+276,advance,Watcher,0,8,68,Watcher card,1023,1.5625,64
+276,advance,Watcher,1,6,71,Eyeball Necklace,1535,0.7812,128
+276,advance,Watcher,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+277,advance,Bloodshot Eye,0,8,69,Bloodshot Eye card,1023,1.5625,64
+277,advance,Bloodshot Eye,1,6,71,Eyeball Necklace,1535,0.7812,128
+277,advance,Bloodshot Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+278,advance,Forest Eye,0,8,70,Forest Eye card,1023,1.5625,64
+278,advance,Forest Eye,1,6,71,Eyeball Necklace,1535,0.7812,128
+278,advance,Forest Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+279,advance,Evil Eye,0,8,71,Evil Eye card,1023,1.5625,64
+279,advance,Evil Eye,1,6,71,Eyeball Necklace,1535,0.7812,128
+279,advance,Evil Eye,2,4,143,Fuuma's Skullcap,2047,0.7812,128
+280,advance,Death Archer,0,8,72,Death Archer card,1023,1.5625,64
+281,advance,Dark Sniper,0,8,73,Dark Sniper card,1023,1.5625,64
+282,advance,Bow Master,0,8,74,Bow Master card,1023,1.5625,64
+282,advance,Bow Master,1,2,124,Master Bow,2047,1.5625,64
+282,advance,Bow Master,2,3,150,Robin's Vest,2559,0.7812,128
+283,advance,Chaos Archer,0,8,75,Chaos Archer card,1023,1.5625,64
+283,advance,Chaos Archer,1,2,124,Master Bow,2047,1.5625,64
+283,advance,Chaos Archer,2,2,125,Robin's Bow,2559,0.7812,128
+284,advance,Worm,0,8,76,Worm card,1023,1.5625,64
+284,advance,Worm,1,9,4,Scale,2047,1.5625,64
+284,advance,Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+285,advance,Evil Worm,0,8,77,Evil Worm card,1023,1.5625,64
+285,advance,Evil Worm,1,9,4,Scale,2047,1.5625,64
+285,advance,Evil Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+286,advance,Purple Worm,0,8,78,Purple Worm card,1023,1.5625,64
+286,advance,Purple Worm,1,9,4,Scale,2047,1.5625,64
+286,advance,Purple Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+287,advance,Lava Worm,0,8,79,Lava Worm card,1023,1.5625,64
+287,advance,Lava Worm,1,9,4,Scale,2047,1.5625,64
+287,advance,Lava Worm,2,4,141,Mercenary Cap,2559,0.7812,128
+288,advance,Scorpion,0,8,80,Scorpion card,1023,1.5625,64
+288,advance,Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+289,advance,King Scorpion,0,8,81,King Scorpion card,1023,1.5625,64
+289,advance,King Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+290,advance,Death Scorpion,0,8,82,Death Scorpion card,1023,1.5625,64
+290,advance,Death Scorpion,1,2,255,Combat Claw,1535,0.7812,128
+291,advance,Harpy,0,8,83,Harpy card,1023,1.5625,64
+291,advance,Harpy,1,3,155,Fuuma's Attire,1535,0.7812,128
+292,advance,Harpy Queen,0,8,84,Harpy Queen card,1023,1.5625,64
+292,advance,Harpy Queen,1,3,155,Fuuma's Attire,1535,0.7812,128
+293,advance,Poison Harpy,0,8,85,Poison Harpy card,1023,1.5625,64
+293,advance,Poison Harpy,1,3,155,Fuuma's Attire,1535,0.7812,128
+294,advance,Toadstool,0,8,86,Toadstool card,1023,1.5625,64
+294,advance,Toadstool,1,1,17,Toadstool,3071,3.125,32
+294,advance,Toadstool,2,1,18,Red Mushroom,3583,0.7812,128
+295,advance,Matango,0,8,87,Matango card,1023,1.5625,64
+295,advance,Matango,1,1,16,Mushroom,3071,3.125,32
+295,advance,Matango,2,1,21,Matsutake,3327,0.3906,256
+296,advance,Myconid,0,8,88,Myconid card,1023,1.5625,64
+296,advance,Myconid,1,1,17,Toadstool,3071,3.125,32
+296,advance,Myconid,2,1,18,Red Mushroom,3583,0.7812,128
+297,advance,Yeti,0,8,89,Yeti card,1023,1.5625,64
+297,advance,Yeti,1,7,11,Proserpina II,1279,0.3906,256
+297,advance,Yeti,2,2,157,Holy Flail,1791,0.7812,128
+298,advance,Bigfoot,0,8,90,Bigfoot card,1023,1.5625,64
+298,advance,Bigfoot,1,2,157,Holy Flail,1535,0.7812,128
+299,advance,Mad Ape,0,8,91,Mad Ape card,1023,1.5625,64
+299,advance,Mad Ape,1,2,157,Holy Flail,1535,0.7812,128
+300,advance,Minotaur,0,8,92,Minotaur card,1023,1.5625,64
+300,advance,Minotaur,1,2,156,Giant's Ironball,2047,1.5625,64
+300,advance,Minotaur,2,3,151,Ryujin's Armor,2559,0.7812,128
+301,advance,Death Minotaur,0,8,93,Death Minotaur card,1023,1.5625,64
+301,advance,Death Minotaur,1,2,156,Giant's Ironball,2047,1.5625,64
+301,advance,Death Minotaur,2,3,148,Knight Plate,2559,0.7812,128
+302,advance,Dark Minotaur,0,8,94,Dark Minotaur card,1023,1.5625,64
+302,advance,Dark Minotaur,1,2,156,Giant's Ironball,2047,1.5625,64
+302,advance,Dark Minotaur,2,3,151,Ryujin's Armor,2559,0.7812,128
+303,advance,Wisp,0,8,95,Wisp card,1023,1.5625,64
+303,advance,Wisp,1,2,189,Witch's Rod,1535,0.7812,128
+303,advance,Wisp,2,3,149,Witch's Robe,2047,0.7812,128
+304,advance,Snow Elemental,0,8,96,Snow Elemental card,1023,1.5625,64
+304,advance,Snow Elemental,1,2,189,Witch's Rod,1535,0.7812,128
+304,advance,Snow Elemental,2,3,149,Witch's Robe,2047,0.7812,128
+305,advance,Wicked Flame,0,8,97,Wicked Flame card,1023,1.5625,64
+305,advance,Wicked Flame,1,2,189,Witch's Rod,1535,0.7812,128
+305,advance,Wicked Flame,2,3,149,Witch's Robe,2047,0.7812,128
+306,advance,Dark Spirit,0,8,98,Dark Spirit card,1023,1.5625,64
+306,advance,Dark Spirit,1,2,189,Witch's Rod,1535,0.7812,128
+306,advance,Dark Spirit,2,3,149,Witch's Robe,2047,0.7812,128
+307,advance,Rune Knight,0,8,99,Rune Knight card,1023,1.5625,64
+307,advance,Rune Knight,1,2,24,Master Sword,2047,1.5625,64
+307,advance,Rune Knight,2,2,23,Knight's Sword,2559,0.7812,128
+308,advance,Silver Knight,0,8,100,Silver Knight card,1023,1.5625,64
+308,advance,Silver Knight,1,2,24,Master Sword,2047,1.5625,64
+308,advance,Silver Knight,2,4,136,Knight Helm,2559,0.7812,128
+309,advance,Dark Knight,0,8,101,Dark Knight card,1023,1.5625,64
+309,advance,Dark Knight,1,2,24,Master Sword,2047,1.5625,64
+309,advance,Dark Knight,2,2,23,Knight's Sword,2559,0.7812,128
+310,advance,Gargoyle,0,8,102,Gargoyle card,1023,1.5625,64
+310,advance,Gargoyle,1,6,8,Black Ring,1535,0.7812,128
+310,advance,Gargoyle,2,1,33,Tower Key,2559,1.5625,64
+311,advance,Ice Gargoyle,0,8,103,Ice Gargoyle card,1023,1.5625,64
+311,advance,Ice Gargoyle,1,6,8,Black Ring,1535,0.7812,128
+311,advance,Ice Gargoyle,2,2,59,Ryujin's Axe,2047,0.7812,128
+312,advance,Belial,0,8,104,Belial card,1023,1.5625,64
+312,advance,Belial,1,6,8,Black Ring,1535,0.7812,128
+312,advance,Belial,2,2,59,Ryujin's Axe,2047,0.7812,128
+313,advance,Colossus,0,8,105,Colossus card,1023,1.5625,64
+313,advance,Colossus,1,6,73,Ancient Charm,1535,0.7812,128
+313,advance,Colossus,2,3,152,Holy Garb,2047,0.7812,128
+314,advance,Colossus II,0,8,106,Colossus II card,1023,1.5625,64
+314,advance,Colossus II,1,6,73,Ancient Charm,1535,0.7812,128
+314,advance,Colossus II,2,3,152,Holy Garb,2047,0.7812,128
+315,advance,Colossus III,0,8,107,Colossus III card,1023,1.5625,64
+315,advance,Colossus III,1,6,73,Ancient Charm,1535,0.7812,128
+315,advance,Colossus III,2,3,152,Holy Garb,2047,0.7812,128
+316,advance,Lesser Demon,0,8,108,Lesser Demon card,1023,1.5625,64
+316,advance,Lesser Demon,1,6,69,Fiend Ring,1535,0.7812,128
+316,advance,Lesser Demon,2,1,33,Tower Key,2559,1.5625,64
+317,advance,Demon,0,8,109,Demon card,1023,1.5625,64
+317,advance,Demon,1,6,69,Fiend Ring,1535,0.7812,128
+317,advance,Demon,2,2,190,Darkness Rod,2047,0.7812,128
+318,advance,Arch Demon,0,8,110,Arch Demon card,1023,1.5625,64
+318,advance,Arch Demon,1,6,69,Fiend Ring,1535,0.7812,128
+318,advance,Arch Demon,2,7,18,Raijin IV,1791,0.3906,256
+319,advance,Cerberus,0,8,111,Cerberus card,1023,1.5625,64
+319,advance,Cerberus,1,3,153,Mercenary Garb,1535,0.7812,128
+320,advance,Hell Hound,0,8,112,Hell Hound card,1023,1.5625,64
+320,advance,Hell Hound,1,3,153,Mercenary Garb,1535,0.7812,128
+321,advance,Poison Hound,0,8,113,Poison Hound card,1023,1.5625,64
+321,advance,Poison Hound,1,7,33,Azuzra IV,1279,0.3906,256
+321,advance,Poison Hound,2,3,153,Mercenary Garb,1791,0.7812,128
+322,advance,Golem,0,8,114,Golem card,1023,1.5625,64
+322,advance,Golem,1,7,1,Golem II,1279,0.3906,256
+322,advance,Golem,2,4,139,Ryujin's Helm,1791,0.7812,128
+323,advance,Ice Golem,0,8,115,Ice Golem card,1023,1.5625,64
+323,advance,Ice Golem,1,7,2,Golem III,1279,0.3906,256
+323,advance,Ice Golem,2,4,139,Ryujin's Helm,1791,0.7812,128
+324,advance,Mudman,0,8,116,Mudman card,1023,1.5625,64
+324,advance,Mudman,1,7,3,Golem IV,1279,0.3906,256
+324,advance,Mudman,2,4,139,Ryujin's Helm,1791,0.7812,128
+325,advance,Snow Lizard,0,8,117,Snow Lizard card,1023,1.5625,64
+325,advance,Snow Lizard,1,9,4,Scale,2047,1.5625,64
+325,advance,Snow Lizard,2,7,12,Proserpina III,2303,0.3906,256
+326,advance,Salamander,0,8,118,Salamander card,1023,1.5625,64
+326,advance,Salamander,1,9,4,Scale,2047,1.5625,64
+326,advance,Salamander,2,7,7,Atom Dragon III,2303,0.3906,256
+327,advance,Vampire Lizard,0,8,119,Vampire Lizard card,1023,1.5625,64
+327,advance,Vampire Lizard,1,9,4,Scale,2047,1.5625,64
+328,advance,Dragon,0,8,120,Dragon card,1023,1.5625,64
+328,advance,Dragon,1,9,4,Scale,2047,1.5625,64
+328,advance,Dragon,2,6,75,Dragon's Eye,2559,0.7812,128
+329,advance,White Dragon,0,8,121,White Dragon card,1023,1.5625,64
+329,advance,White Dragon,1,9,4,Scale,2047,1.5625,64
+329,advance,White Dragon,2,6,75,Dragon's Eye,2559,0.7812,128
+330,advance,Soul Dragon,0,8,122,Soul Dragon card,1023,1.5625,64
+330,advance,Soul Dragon,1,9,4,Scale,2047,1.5625,64
+330,advance,Soul Dragon,2,7,8,Atom Dragon IV,2303,0.3906,256
+331,advance,Angel,0,8,123,Angel card,1023,1.5625,64
+331,advance,Angel,1,6,67,Angel's Charm,1535,0.7812,128
+331,advance,Angel,2,4,137,Witch's Hat,2047,0.7812,128
+332,advance,Seraph,0,8,124,Seraph card,1023,1.5625,64
+332,advance,Seraph,1,6,67,Angel's Charm,1535,0.7812,128
+332,advance,Seraph,2,4,137,Witch's Hat,2047,0.7812,128
+333,advance,Archangel,0,8,125,Archangel card,1023,1.5625,64
+333,advance,Archangel,1,6,67,Angel's Charm,1535,0.7812,128
+333,advance,Archangel,2,4,137,Witch's Hat,2047,0.7812,128
+334,advance,Vampire,0,8,126,Vampire card,1023,1.5625,64
+334,advance,Vampire,1,7,27,Oblivion III,1279,0.3906,256
+334,advance,Vampire,2,3,154,Darkness Robe,1791,0.7812,128
+335,advance,Blood Fiend,0,8,127,Blood Fiend card,1023,1.5625,64
+335,advance,Blood Fiend,1,7,27,Oblivion III,1279,0.3906,256
+335,advance,Blood Fiend,2,3,154,Darkness Robe,1791,0.7812,128
+336,advance,Vampire Lord,0,8,128,Vampire Lord card,1023,1.5625,64
+336,advance,Vampire Lord,1,7,28,Oblivion IV,1279,0.3906,256
+336,advance,Vampire Lord,2,3,154,Darkness Robe,1791,0.7812,128
+337,advance,Reaper,0,8,129,Reaper card,1023,1.5625,64
+337,advance,Reaper,1,1,49,Labyrinth Map,2047,1.5625,64
+337,advance,Reaper,2,9,3,Bone,3071,1.5625,64
+338,advance,Specter,0,8,130,Specter card,1023,1.5625,64
+338,advance,Specter,1,1,49,Labyrinth Map,2047,1.5625,64
+338,advance,Specter,2,9,3,Bone,3071,1.5625,64
+339,advance,Envoy of Death,0,8,131,Envoy of Death card,1023,1.5625,64
+339,advance,Envoy of Death,1,1,49,Labyrinth Map,2047,1.5625,64
+339,advance,Envoy of Death,2,9,3,Bone,3071,1.5625,64
+340,advance,Holy Giant,0,8,132,Holy Giant card,1023,1.5625,64
+340,advance,Holy Giant,1,7,22,Arbiter III,1279,0.3906,256
+341,advance,Blue Giant,0,8,133,Blue Giant card,1023,1.5625,64
+341,advance,Blue Giant,1,7,22,Arbiter III,1279,0.3906,256
+342,advance,Titan,0,8,134,Titan card,1023,1.5625,64
+342,advance,Titan,1,7,23,Arbiter IV,1279,0.3906,256
+343,advance,Flaming Eye,0,8,135,Flaming Eye card,1023,1.5625,64
+343,advance,Flaming Eye,1,6,73,Ancient Charm,1535,0.7812,128
+343,advance,Flaming Eye,2,2,222,Shuriken,2047,0.7812,128
+344,advance,Frigid Eye,0,8,136,Frigid Eye card,1023,1.5625,64
+344,advance,Frigid Eye,1,6,73,Ancient Charm,1535,0.7812,128
+344,advance,Frigid Eye,2,2,222,Shuriken,2047,0.7812,128
+345,advance,Dark Eye,0,8,137,Dark Eye card,1023,1.5625,64
+345,advance,Dark Eye,1,6,73,Ancient Charm,1535,0.7812,128
+345,advance,Dark Eye,2,2,222,Shuriken,2047,0.7812,128
+346,advance,Sunmoon,0,8,138,Sunmoon card,1023,1.5625,64
+347,advance,Kitten Champ,0,8,139,Kitten Champ card,1023,1.5625,64
+348,advance,Muga,0,8,140,Muga card,1023,1.5625,64
+349,advance,Captain Gully,0,8,141,Captain Gully card,1023,1.5625,64
+351,advance,Giant,0,8,142,Giant card,1023,1.5625,64
+353,advance,Haunted Armor,0,8,143,Haunted Armor card,1023,1.5625,64
+367,advance,Yeti King,0,8,144,Yeti King card,1023,1.5625,64

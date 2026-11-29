@@ -1,5 +1,20 @@
 # Patch notes
 
+## 2026-11-29 · Solo playtest 3
+
+- Rod spellbinding now works directly from the tray where you place the second item. Set an identified rod and a compatible, identified book on any two trays and press **Select**. The bench shows the action, price and result. A bound rod alone offers to return its book.
+- Binding, swapping and recovering each cost **10G**, down from 100G. The smith takes payment from your bag. A swap returns the previous book with its upgrades.
+- Modders can browse the original USA data alongside the Solo exports, including the boss trophies, new gear and special drop odds. The release also includes the native forge and loot studies, the USA candidate symbol map, and eight technical research reports. [Data index](references/usa-tables/) · [Modding guide](docs/modding.md)
+
+### Playtest 3 fingerprints
+
+| File | SHA-256 |
+| --- | --- |
+| ss2-hack.bps | `1af3ed095bb475da2581d687ea1f66a507cf573547e05ecb921caa7fc896f093` |
+| Patched USA ROM | `d58eb410458a5fb14f349a9af8c690db3c2ab05314db44b4d2a37d40a31af976` |
+
+[Rod binding and forge checks](docs/checks/2026-11-29-rod-binding.md)
+
 ## 2026-11-27 · Solo playtest 2
 
 - Inspect any campaign trophy to see three named results. Each has its own ingredient line with carried/required counts. A complete recipe shows **Ready**.
