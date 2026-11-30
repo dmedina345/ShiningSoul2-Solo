@@ -2,7 +2,7 @@
 
 ## Reproduce the playtest
 
-Start with the build commands in the [README](README.md). Playtest 4 enables 38 patches. The [reference data](references/usa-tables/) includes the original USA and current Solo tables. The [modding guide](docs/modding.md) covers the pinned EU source, USA breakpoints and room inspector. Compare the ROM and BPS hashes with the [release fingerprints](CHANGELOG.md#playtest-4-fingerprints). The base is read-only. Generated files and personal saves stay in ignored directories.
+Start with the build commands in the [README](README.md). Playtest 4.1 enables 39 patches. The [reference data](references/usa-tables/) includes the original USA and current Solo tables. The [modding guide](docs/modding.md) covers the pinned EU source, USA breakpoints and room inspector. Compare the ROM and BPS hashes with the [release fingerprints](CHANGELOG.md#playtest-41-fingerprints). The base is read-only. Generated files and personal saves stay in ignored directories.
 
 A fast end-to-end check is to apply the release BPS to a clean USA dump in an independent BPS patcher, then compare the resulting ROM hash with a source build. Boot it in mGBA, enter Goblin Fort and open Status. The EXP bar should be visible during play, and NEXT should decrease after a kill that awards EXP within the same level.
 
@@ -16,6 +16,7 @@ A fast end-to-end check is to apply the release BPS to a clean USA dump in an in
 | Solo puzzle objects and HUD clue | [Force secrets](hack/force_secrets.py) and [room inspection](tools/room_objects.py) |
 | Opening choice, boss spoils and merchant stock | [Adventure events and reward tables](hack/adventure.py) and [encounter checks](docs/checks/2026-11-30-adventure.md) |
 | Casting and inspecting a bound rod | [Spellbinding](hack/spellbinding.py) |
+| Smith offers from carried and bank gold | [Forge payment](hack/forge_payment.py) and [payment checks](docs/checks/2026-11-30-bank-payments.md) |
 | Set bonuses, unique weapons and utility affixes | [Sets](hack/sets.py), [weapons](hack/newweapons.py), [affixes](hack/affixes.py) |
 | Field and Status displays | [EXP display](hack/experience_display.py) and [boss HP](hack/bossbar.py) |
 | Inventory and persistent storage | [Stacks](hack/stackables.py) and [warehouse](hack/warehouse.py) |

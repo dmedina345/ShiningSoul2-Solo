@@ -768,7 +768,7 @@ def sp_regen_faster(rom):
 # Patches from the helper modules (hack/qol.py, hack/stackables.py, hack/warehouse.py) that are built by
 # default.  A name goes in here only after the lead has run it in the emulator or read it line by line.
 ENABLED_EXTRA = {
-    "opening_skip", "traveling_merchant",
+    "opening_skip", "traveling_merchant", "bank_forge_offers",
     "experience_display",
     "experience_gear", "boss_forging", "spellbinding",
     "text_fast",            # run in mGBA: a two-line box types in about half a second, A still advances

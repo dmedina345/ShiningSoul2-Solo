@@ -112,7 +112,7 @@ def main() -> None:
     all_patches = dict(base_patches.PATCHES)
     for mod_name in ("hack.qol", "hack.stackables", "hack.warehouse", "hack.bossbar", "hack.affixes",
                      "hack.newweapons", "hack.sets", "hack.equipment_rewards", "hack.spellbinding",
-                     "hack.experience_display", "hack.adventure"):
+                     "hack.experience_display", "hack.adventure", "hack.forge_payment"):
         try:
             mod = importlib.import_module(mod_name)
         except ModuleNotFoundError as e:

@@ -273,7 +273,7 @@ def spellbinding(rom):
         beq incompatible
         adds r7, #1
     funds:
-        bl 0x0805d39c
+        bl 0x0805b04c
         cmp r0, #{FEE}
         blo poor
         adds r0, r7, #0
@@ -392,7 +392,7 @@ def spellbinding(rom):
     prompts = [
         f"Select to bind  {FEE}G", f"Select to swap  {FEE}G", f"Select to unbind  {FEE}G",
         "Add a spellbook to a tray", "Identify the gear first", "Cannot use this spellbook",
-        f"Need {FEE}G in your bag", "Spell bound to rod", "Spell swapped", "Spellbook recovered",
+        f"Need {FEE}G in bag or bank", "Spell bound to rod", "Spell swapped", "Spellbook recovered",
     ]
     glyph = {ch: n for n, ch in CHARS.items()}
     glyph.update({str(n): 0x41 + n for n in range(10)})

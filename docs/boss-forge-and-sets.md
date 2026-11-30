@@ -4,7 +4,9 @@ Each campaign clear also offers a wearable, permanent stat food or forge ore alo
 
 ## Using the smith
 
-Defeat a campaign boss to earn its trophy. Each clear pays one, including repeat clears. Inspect the trophy with Select. The first line names the item, the next lists the pieces in your bag over the quantity needed, and Ready appears when you have enough. Materials on the smith’s trays or in storage are outside the bag count. The smith accepts the trophy and two listed materials in any order. With all three on the trays, highlight an ingredient and press Select to see the finished item, its requirements and bonuses. Close the preview with B. Move gold to the payment slot and confirm to forge it. The two materials can be any grade.
+Defeat a campaign boss to earn its trophy. Each clear pays one, including repeat clears. Inspect the trophy with Select. The first line names the item, the next lists the pieces in your bag over the quantity needed, and Ready appears when you have enough. Materials on the smith’s trays or in storage are outside the bag count. The smith accepts the trophy and two listed materials in any order. The two materials can be any grade. With all three on the trays, highlight an ingredient and press Select to see the finished item, its requirements and bonuses. Close the preview with B.
+
+When the bench shows **Down to offer gold**, press **Down** on any tray with an empty hand. The offer starts at 100G or your combined balance if you have less. Use **Left/Right** to select a digit and **Up/Down** to change it. Press **A**, then choose **Yes** to forge. The smith spends carried gold first and draws the remainder from the bank. **B** backs out, and declining the offer keeps all three ingredients on the bench. You can also move a carried gold stack to the scales as before.
 
 If the bag is full, the trophy lands at your feet. For Deatharte and Chaos, the game first tries an empty slot on an unlocked warehouse shelf. Keep a bag or warehouse slot free before those ending sequences.
 

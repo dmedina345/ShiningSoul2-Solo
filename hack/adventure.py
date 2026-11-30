@@ -210,6 +210,19 @@ ORE_OFFERS = (("Mithril", 150, 10), ("Orihalcon", 600, 20), ("Dark Matter", 1000
 
 def traveling_merchant(rom):
     """The tutorial guide sometimes sells rare ore and exclusive Trail Gloves in dungeons."""
+    # SpendInventoryCurrency also serves the warehouse menu. In the field
+    # there is no menu, so use the character's bank directly on its bank leg.
+    _place(rom, cave(8), """
+        cmp r1, #0
+        beq field
+        ldr r0, [r1]
+        cmp r0, #4
+        bx lr
+    field:
+        cmp r1, #4
+        bx lr
+    """, "choose the real bank when no inventory menu is open")
+    hook(rom, 0x7be50, cave(8), "08680428", "check for an open warehouse menu")
     gloves, glove_price = 174, 240
     copy_item(rom, "gloves", 0, gloves, "Trail Gloves", (7, 15, 5, 10, 0, 0), 0x10)
     glove_prompt = scene_text(rom, 1, [f"Trail Gloves  {glove_price}G?", "Faster walk and 10 HP."])
@@ -320,7 +333,7 @@ def traveling_merchant(rom):
         movs r0, #0
         str r0, [sp, #8]
         str r0, [sp, #12]
-        bl 0x0805d39c
+        bl 0x0805b04c
         cmp r0, r4
         blo poor
         mov r0, sp
@@ -348,7 +361,7 @@ def traveling_merchant(rom):
         add sp, #16
         pop {{r4-r6, pc}}
         .ltorg
-    """, "sell exclusive gloves or regional forge ore using carried gold")
+    """, "sell exclusive gloves or regional forge ore using bag and bank gold")
 
 
 PATCHES = {"opening_skip": (opening_skip, False), "traveling_merchant": (traveling_merchant, False)}

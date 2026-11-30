@@ -1,5 +1,19 @@
 # Patch notes
 
+## 2026-11-30 · Solo playtest 4.1
+
+- The traveling merchant and the smith’s 10G rod services now accept bank gold, just like town shops. They spend carried gold first and cover the balance from the bank.
+- The smith now lets you offer gold directly from a ready recipe. Place the three ingredients, press **Down** on any tray with an empty hand, adjust the amount and confirm **Yes** to forge. Canceling keeps your ingredients on the bench and your gold in place. You can still place a carried stack on the scales.
+
+[Bank payment checks](docs/checks/2026-11-30-bank-payments.md)
+
+### Playtest 4.1 fingerprints
+
+| File | SHA-256 |
+| --- | --- |
+| ss2-hack.bps | `fdd5e3c94b356993303d5f05dfe933e97fb702eeec7ed7745f4203265e51cbdb` |
+| Patched USA ROM | `3e40540d9f15934654c696c03c5ed704b33905fd89ce756af10e2df9f2d79ab6` |
+
 ## 2026-11-30 · Solo playtest 4
 
 - Inspect a bound rod with **Select** to see the book icon, spell name and level. The rod keeps its own name and stat display.

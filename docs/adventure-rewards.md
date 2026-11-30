@@ -24,7 +24,7 @@ Normal and Advance use the same offers. Repeat clears let you take a different i
 
 ## Find the traveling merchant
 
-The guide from the opening road has a **one-in-four chance** to appear near the entrance to the **second room** in the six dungeons below. The game rolls when the room loads. Walk up, face him and press **A**. He offers exclusive **Trail Gloves** for **240G**. Any of the eight starting classes can wear them for **10 more max HP** and a faster walk. Choose **No** to see his regional ore, or decline again to leave. You can speak to him again while he's there. He charges carried gold once an item fits in your bag.
+The guide from the opening road has a **one-in-four chance** to appear near the entrance to the **second room** in the six dungeons below. The game rolls when the room loads. Walk up, face him and press **A**. He offers exclusive **Trail Gloves** for **240G**. Any of the eight starting classes can wear them for **10 more max HP** and a faster walk. Choose **No** to see his regional ore, or decline again to leave. You can speak to him again while he's there. Once the item fits in your bag, he spends your carried gold first and draws any remainder from the bank.
 
 | Dungeons | Ore | Price | Forge grade |
 | --- | --- | ---: | ---: |
