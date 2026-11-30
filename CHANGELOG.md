@@ -1,5 +1,21 @@
 # Patch notes
 
+## 2026-11-30 · Solo playtest 4
+
+- Inspect a bound rod with **Select** to see the book icon, spell name and level. The rod keeps its own name and stat display.
+- Each of the eleven solo campaign bosses offers a wearable accessory, a permanent stat food or grade-100 ore after paying the usual forge trophy. Repeat clears give another choice on Normal and Advance.
+- The opening guide can visit the second room of six dungeons. He sells exclusive Trail Gloves for 240G and regional Mithril, Orihalcon or Dark Matter.
+- New solo characters can skip the tutorial fight, tournament and first royal audience. Choose **No** at **Play the full opening?** to begin in the throne room with the tutorial EXP and your starting kit.
+
+[Reward table and merchant prices](docs/adventure-rewards.md) · [mGBA checks](docs/checks/2026-11-30-adventure.md)
+
+### Playtest 4 fingerprints
+
+| File | SHA-256 |
+| --- | --- |
+| ss2-hack.bps | `b9ce20d6c07a01ece30718636826eb309db64485542f15f84cd7bc80f77ecca4` |
+| Patched USA ROM | `872996fe31823a9b2138e7edaba5ed0bc5fcb3d57ee7855d58d731f375ce6384` |
+
 ## 2026-11-29 · Solo playtest 3
 
 - Rod spellbinding now works directly from the tray where you place the second item. Set an identified rod and a compatible, identified book on any two trays and press **Select**. The bench shows the action, price and result. A bound rod alone offers to return its book.

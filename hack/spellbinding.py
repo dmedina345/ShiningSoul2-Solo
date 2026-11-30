@@ -11,11 +11,84 @@ TAG = 0xB400
 FEE = 10
 
 
+def bound_rod_detail(rom):
+    # The detail panel receives the exact bag/equipment instance as r2.
+    # Draw the two item icons in its header, then the embedded book's name.
+    display = smith_cave(41)
+    _place(rom, display, f"""
+        push {{r4-r7, lr}}
+        ldrh r4, [r2]
+        cmp r4, #2
+        bne ordinary
+        ldrh r4, [r2, #2]
+        ldr r5, =746
+        cmp r4, r5
+        bhi ordinary
+        ldr r5, =412
+        muls r4, r5
+        ldr r6, =0x084317b4
+        ldrh r4, [r6, r4]
+        cmp r4, #5
+        bne ordinary
+        ldrh r4, [r2, #10]
+        ldr r6, ={TAG + 266}
+        subs r4, r4, r6
+        cmp r4, #125
+        bhi ordinary
+        sub sp, #96
+        movs r0, #22
+        bl 0x0805fc58
+        ldr r6, =266
+        adds r4, r4, r6
+        mov r2, sp
+        movs r0, #0
+        str r0, [r2, #4]
+        str r0, [r2, #8]
+        str r0, [r2, #12]
+        movs r0, #2
+        strh r0, [r2]
+        strh r4, [r2, #2]
+        movs r0, #40
+        movs r1, #32
+        movs r3, #8
+        bl 0x0805fc58
+        muls r4, r5
+        ldr r6, =0x0843167e     @ English name slot
+        adds r4, r4, r6
+        add r0, sp, #16
+        movs r6, #31
+    name:
+        ldrh r1, [r4]
+        cmp r1, #0
+        beq end_name
+        strh r1, [r0]
+        adds r4, #2
+        adds r0, #2
+        subs r6, #1
+        bne name
+    end_name:
+        ldr r1, =0xfffd
+        strh r1, [r0]
+        add r0, sp, #16
+        movs r1, #7
+        movs r2, #3
+        bl 0x08019f44
+        add sp, #96
+        pop {{r4-r7, pc}}
+    ordinary:
+        bl 0x0805fc58
+        pop {{r4-r7, pc}}
+        .ltorg
+    """, "show the bound book icon, spell and level on this rod")
+    hook(rom, 0x814be, display, _bl(0x814be, 0x5fc58).hex(), "identify a bound rod on inspection")
+
+
 def spellbinding(rom):
     """Bind or recover a compatible spellbook for 10 gold with SELECT at the smith's bench."""
     smith_inputs(rom, BINDING)
+    bound_rod_detail(rom)
 
-    message(rom, cave(141), ["Set a rod and book on trays.", f"Press Select to bind. {FEE}G."])
+    message(rom, cave(141), ["Set a rod and book on trays.", f"Press Select to bind. {FEE}G."], dialogue=True)
     rom.w32(0x3d8d18 + 388 * 4, ROM_BASE + cave(141), "English smith greeting", expect=0x083b51da)
 
     def addr(index):

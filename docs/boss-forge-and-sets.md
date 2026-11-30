@@ -1,5 +1,7 @@
 # Boss forge and set bonus guide
 
+Each campaign clear also offers a wearable, permanent stat food or forge ore alongside the trophy. [Reward choices by boss](adventure-rewards.md#choose-a-boss-reward)
+
 ## Using the smith
 
 Defeat a campaign boss to earn its trophy. Each clear pays one, including repeat clears. Inspect the trophy with Select. The first line names the item, the next lists the pieces in your bag over the quantity needed, and Ready appears when you have enough. Materials on the smith’s trays or in storage are outside the bag count. The smith accepts the trophy and two listed materials in any order. With all three on the trays, highlight an ingredient and press Select to see the finished item, its requirements and bonuses. Close the preview with B. Move gold to the payment slot and confirm to forge it. The two materials can be any grade.

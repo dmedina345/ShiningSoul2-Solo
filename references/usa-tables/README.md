@@ -1,15 +1,15 @@
 # Shining Soul II data tables
 
-The files here reproduce all 17 CSVs from the original USA research. The [Solo directory](solo/) contains 13 exports from the full November 29 playtest. IDs are decimal. ROM offsets are hexadecimal file positions. The GBA bus address is the file offset plus `0x08000000`.
+The files here reproduce all 17 CSVs from the original USA research. The [Solo directory](solo/) contains 13 exports from the full November 30 playtest. IDs are decimal. ROM offsets are hexadecimal file positions. The GBA bus address is the file offset plus `0x08000000`.
 
 ## Items, monsters and drops
 
-| Records | Original USA | Solo playtest 3 |
+| Records | Original USA | Solo playtest 4 |
 | --- | --- | --- |
 | Weapons, rods and spellbooks | [747 slots](weapons.csv) | [747 slots](solo/weapons.csv), including Cinder, Quick Cinder and Ward Cinder Rods |
 | Armor | [Armor](armor.csv) | [Armor](solo/armor.csv) |
 | Helmets | [Helmets](helmets.csv) | [Helmets](solo/helmets.csv) |
-| Gloves, shields and orbs | [Gloves](gloves.csv) | [Gloves](solo/gloves.csv) |
+| Gloves, shields and orbs | [Gloves](gloves.csv) | [Gloves](solo/gloves.csv), including the merchant’s Trail Gloves at ID 174 |
 | Accessories | [Accessories](accessories.csv) | [Accessories](solo/accessories.csv) |
 | Consumables and quest items | [100 slots](consumables.csv) | [110 slots](solo/consumables.csv), including Cinder Crest at ID 73 and ten trophies at IDs 100–109 |
 | Materials | [Materials](materials.csv) | [Materials](solo/materials.csv) |

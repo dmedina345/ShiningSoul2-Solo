@@ -52,16 +52,23 @@ def copy_item(rom, table, source, target, name, bonuses=None, bonus_offset=None)
     rom.write(dst + NAMES_LEN, stats, name + " attributes")
 
 
-def message(rom, offset, lines):
+def message(rom, offset, lines, *, dialogue=False):
     chars = {char: code for code, char in CHARS.items()}
     chars.update({str(n): 0x41 + n for n in range(10)})
     chars["/"] = 0x4b
+    chars["?"] = 0x3c
     # Private placeholders expanded before the native font sees trophy text.
     chars.update({chr(0xe000 + i): 0x6000 + i for i in range(16)})
     units = [0, 1]
     for line in lines:
         units.extend(chars[ch] for ch in line)
         units.append(0xffff)
+    if dialogue:
+        # Native speech boxes always contain two lines and exactly one break.
+        if len(lines) == 2:
+            units.pop()
+        elif len(lines) != 1:
+            raise ValueError("scene dialogue needs one or two lines")
     units.append(0xfffd)
     data = struct.pack(f"<{len(units)}H", *units)
     if offset == len(rom.data):
@@ -578,6 +585,8 @@ def boss_forging(rom):
 
     # These are each encounter's final completion call, after all phases.
     # Finish through the native routine so exits and story flags still advance.
+    from hack.adventure import boss_reward_choice
+    choose_spoils = boss_reward_choice(rom)
     piece(rom, 57, f"""
         push {{r4, lr}}
         sub sp, #16
@@ -611,7 +620,8 @@ def boss_forging(rom):
         b drop
     done:
         add sp, #16
-        bl 0x08056d4c
+        lsrs r0, r4, #16
+        bl {choose_spoils:#x}
         pop {{r4, pc}}
         .ltorg
     """, "award boss part and finish encounter")

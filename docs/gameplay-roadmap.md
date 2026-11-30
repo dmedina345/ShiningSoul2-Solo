@@ -2,6 +2,8 @@
 
 The best next playtest is a Dark Wizard trying to make a Cinder Rod after Gobovich. It exercises the new trophy, ore supply, smith and spellbinding in one trip. Record whether the player can discover the recipe, find the missing materials and get back to fighting without looking up a guide. Playtest 2 implements the carried counts, solo Force chest reveals, longer MISS cue and Advance Cinder choice described below. Targeted loot highlighting, recipe pinning, an ore exchange and a full menu pause remain ideas. [Playtest 2 results](checks/2026-11-27-solo-update.md)
 
+Playtest 4 adds two routes to a missing forge ore. Choose it as a boss reward, or buy regional stock on a traveling merchant visit. For the Cinder Rod playtest, record which route supplied the Mithril and how long it took to find the Bone. [Boss rewards and merchant stock](adventure-rewards.md)
+
 ## 1. Show what a recipe still needs
 
 Inspecting a trophy already reveals three recipes. Add carried-material counts beside each ingredient, for example **Bone 1/2**. Start with bag counts and the existing inspect screen. A later version could let the player pin one recipe and see a small notification when it becomes craftable. Monster Hunter Rise uses a wishlist to tell hunters when they have collected the needed materials. An on-demand list suits the GBA screen and keeps the combat HUD clear. [Existing recipes](boss-forge-and-sets.md) · [Capcom’s wishlist description](https://game.capcom.com/manual/MHRISE/en/switch/page/4/2)
