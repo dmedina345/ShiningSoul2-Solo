@@ -2,6 +2,7 @@
 import struct
 
 from ss2text import CHARS
+from hack.bossbar import EMIT, _record, _tile
 from hack.patches import ROM_BASE, _bl, _place
 from hack.equipment_rewards import BINDING, cave, smith_cave, piece, hook, message, smith_inputs
 
@@ -12,34 +13,52 @@ FEE = 10
 
 
 def bound_rod_detail(rom):
-    # The detail panel receives the exact bag/equipment instance as r2.
-    # Draw the two item icons in its header, then the embedded book's name.
+    # Both views inspect the stored instance, including rods belonging to a
+    # different class. Return its book ID in r3 while preserving x/y and r2.
+    identify = ROM_BASE + cave(18)
+    _place(rom, cave(18), f"""
+        push {{r4}}
+        ldrh r3, [r2]
+        cmp r3, #2
+        bne none
+        ldrh r3, [r2, #10]
+        ldr r4, ={TAG + 266}
+        subs r3, r3, r4
+        cmp r3, #125
+        bhi none
+        ldrh r3, [r2, #2]
+        ldr r4, =746
+        cmp r3, r4
+        bhi none
+        ldr r4, =412
+        muls r3, r4
+        ldr r4, =0x084317b4
+        ldrh r3, [r4, r3]
+        cmp r3, #5
+        bne none
+        ldrh r3, [r2, #10]
+        ldr r4, ={TAG}
+        subs r3, r3, r4
+        b done
+    none:
+        movs r3, #0
+    done:
+        pop {{r4}}
+        bx lr
+        .ltorg
+    """, "read a tagged spellbook from a rod for display")
     display = smith_cave(41)
     _place(rom, display, f"""
         push {{r4-r7, lr}}
-        ldrh r4, [r2]
-        cmp r4, #2
-        bne ordinary
-        ldrh r4, [r2, #2]
-        ldr r5, =746
-        cmp r4, r5
-        bhi ordinary
-        ldr r5, =412
-        muls r4, r5
-        ldr r6, =0x084317b4
-        ldrh r4, [r6, r4]
-        cmp r4, #5
-        bne ordinary
-        ldrh r4, [r2, #10]
-        ldr r6, ={TAG + 266}
-        subs r4, r4, r6
-        cmp r4, #125
-        bhi ordinary
+        adds r7, r3, #0
+        bl {identify:#x}
+        adds r4, r3, #0
+        adds r3, r7, #0
+        cmp r4, #0
+        beq ordinary
         sub sp, #96
         movs r0, #22
         bl 0x0805fc58
-        ldr r6, =266
-        adds r4, r4, r6
         mov r2, sp
         movs r0, #0
         str r0, [r2, #4]
@@ -52,6 +71,7 @@ def bound_rod_detail(rom):
         movs r1, #32
         movs r3, #8
         bl 0x0805fc58
+        ldr r5, =412
         muls r4, r5
         ldr r6, =0x0843167e     @ English name slot
         adds r4, r4, r6
@@ -81,6 +101,39 @@ def bound_rod_detail(rom):
         .ltorg
     """, "show the bound book icon, spell and level on this rod")
     hook(rom, 0x814be, display, _bl(0x814be, 0x5fc58).hex(), "identify a bound rod on inspection")
+    # A seven-pixel open book sits in the empty lower corner of a rod's tile.
+    art = cave(19) + 152
+    sprite = _record()
+    book = ("00000000", "ff00ff00", "f1ff11f0", "f31f31f0",
+            "f11f11f0", "fffffff0", "000f0000", "00000000")
+    tile = _tile([[int(pixel, 16) for pixel in row] for row in book])
+    rom.write(art, sprite + tile, "bound rod book icon", expect=bytes(len(sprite) + len(tile)))
+    _place(rom, cave(19), f"""
+        push {{r0, r1, lr}}
+        adds r2, r6, #0
+        bl {identify:#x}
+        cmp r3, #0
+        beq done
+        sub sp, #16
+        movs r2, #0
+        str r2, [sp]
+        ldr r3, ={ROM_BASE + art:#x}
+        str r3, [sp, #8]
+        adds r3, #48
+        str r3, [sp, #4]
+        adds r3, #{len(sprite) - 48}
+        str r3, [sp, #12]
+        movs r3, #0
+        bl {EMIT & ~1:#x}
+        add sp, #16
+    done:
+        adds r2, r6, #0
+        adds r3, r7, #0
+        pop {{r0, r1, pc}}
+        .ltorg
+    """, "mark a bound rod before drawing its normal icon")
+    for site in (0x808c0, 0x808f2, 0x80994, 0x809b4, 0x80df2, 0x80e22, 0x80eac, 0x80ece):
+        hook(rom, site, cave(19), "321c3b1c", "mark bound rods in bags, weapon slots, storage and trays")
 
 
 def spellbinding(rom):

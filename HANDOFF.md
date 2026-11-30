@@ -2,7 +2,7 @@
 
 ## Reproduce the playtest
 
-Start with the build commands in the [README](README.md). Playtest 4.1 enables 39 patches. The [reference data](references/usa-tables/) includes the original USA and current Solo tables. The [modding guide](docs/modding.md) covers the pinned EU source, USA breakpoints and room inspector. Compare the ROM and BPS hashes with the [release fingerprints](CHANGELOG.md#playtest-41-fingerprints). The base is read-only. Generated files and personal saves stay in ignored directories.
+Start with the build commands in the [README](README.md). Playtest 4.2 enables 39 patches. The [reference data](references/usa-tables/) includes the original USA and current Solo tables. The [modding guide](docs/modding.md) covers the pinned EU source, USA breakpoints and room inspector. Compare the ROM and BPS hashes with the [release fingerprints](CHANGELOG.md#playtest-42-fingerprints). The base is read-only. Generated files and personal saves stay in ignored directories.
 
 A fast end-to-end check is to apply the release BPS to a clean USA dump in an independent BPS patcher, then compare the resulting ROM hash with a source build. Boot it in mGBA, enter Goblin Fort and open Status. The EXP bar should be visible during play, and NEXT should decrease after a kill that awards EXP within the same level.
 

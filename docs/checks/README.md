@@ -4,6 +4,7 @@ Check the release fingerprints against the [patch notes](../../CHANGELOG.md). Th
 
 | Feature | What the checks establish |
 | --- | --- |
+| Solo playtest 4.2 | Compared bound-rod icons in the item and warehouse screens, edited and canceled forge offers, checked which full-bag purchases fit, and collected boss rewards on both difficulties. [UI and transaction checks](2026-11-30-ui-polish.md) |
 | Solo playtest 4.1 | Bought from all four town shop inventories and the traveling merchant, paid for rod services, and forged using carried and bank balances. Confirmed a bank deduction after a fresh boot. [Bank payment checks](2026-11-30-bank-payments.md) |
 | Solo playtest 4 | Inspected bound rods, collected extra rewards in all 11 arenas on both difficulties, bought ore at all six merchant sites and entered Goblin Fort after a fresh skip and battery reload. [Adventure checks](2026-11-30-adventure.md) |
 | Solo playtest 3 | Reproduced the old failure on the book tray. Bound, swapped, recovered and cast with the new build. Rechecked all 33 boss crafts and both Advance rod upgrades. [Rod binding and forge checks](2026-11-29-rod-binding.md) |

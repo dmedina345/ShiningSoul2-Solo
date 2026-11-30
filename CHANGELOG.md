@@ -1,5 +1,21 @@
 # Patch notes
 
+## 2026-11-30 · Solo playtest 4.2
+
+- Bound rods have a small open-book mark in the bag, equipped weapon slots, warehouse and smith trays. Press **Select** on a rod to read its spell and level.
+- A ready trophy recipe now shows both the preview and payment controls. The amount selector shows how to edit digits and limits the cursor to the size of your balance. The final question shows the exact price for both bank offers and carried stacks. For a bank offer, **B** or **No** at confirmation reopens the same amount and digit. A second **B** returns to the original tray.
+- The traveling merchant shows how to reach his ore stock, the grade of each ore and the name of the item he delivered. A full bag can now receive a purchase when paying frees a gold slot.
+- Boss choices show an accessory benefit, the alternate stat and the ore before you choose. The receipt names what you took and where it went. The opening prompt now explicitly tells you which answer skips the King.
+
+[Controlled mGBA checks](docs/checks/2026-11-30-ui-polish.md)
+
+### Playtest 4.2 fingerprints
+
+| File | SHA-256 |
+| --- | --- |
+| ss2-hack.bps | `ebc68d831fdd9454d38aded6f204a650176f217dd150b92d7ce56475ee9fc955` |
+| Patched USA ROM | `535398b6109ab523f5cef16dd4f176b9bc9125a410ffed2d55c68a3399f69aa6` |
+
 ## 2026-11-30 · Solo playtest 4.1
 
 - The traveling merchant and the smith’s 10G rod services now accept bank gold, just like town shops. They spend carried gold first and cover the balance from the bank.
